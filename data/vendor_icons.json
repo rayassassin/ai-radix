@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-01 00:05:04",
-  "vendors_total": 60,
-  "vendors_with_icon": 37,
-  "models_total": 470,
-  "models_with_icon": 433
+  "generated_at": "2026-12-01 01:05:04",
+  "vendors_total": 59,
+  "vendors_with_icon": 36,
+  "models_total": 469,
+  "models_with_icon": 432
  },
  "icons": {
   "aion-labs": {
@@ -91,11 +91,6 @@
    "f": "f667ecdae0.png",
    "t": "normal",
    "from": "le-chat"
-  },
-  "moondream": {
-   "f": "d418ae0321.png",
-   "t": "normal",
-   "from": "官网自抓"
   },
   "moonshotai": {
    "f": "aacfa66c7a.png",
