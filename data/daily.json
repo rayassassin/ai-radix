@@ -3,12 +3,130 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-02 07:05:03",
+ "fetched_at": "2026-12-02 08:05:05",
  "count": 30,
- "event_total": 253,
- "earliest": "2026-11-02",
- "latest": "2026-12-01",
+ "event_total": 262,
+ "earliest": "2026-11-03",
+ "latest": "2026-12-02",
  "days": [
+  {
+   "date": "2026-12-02",
+   "generated_at": "2026-12-02T00:00:20.105Z",
+   "window_start": "2026-12-01T00:00:00.000Z",
+   "window_end": "2026-12-02T00:00:00.000Z",
+   "lead": {
+    "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+    "paragraph": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。"
+   },
+   "url": "https://aihot.news/daily/2026-12-02",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "Google DeepMind 开源 CellGemma 细胞响应预测模型",
+       "summary": "Google DeepMind 发布开源基础模型 CellGemma，用于预测人类细胞对候选治疗的响应，采用 Apache 2.0 许可。模型基于 Gemma 4 E4B 架构，训练超过 5.64 亿个细胞状态，可在单张工作站 GPU 上本地运行，覆盖小分子药物、细胞因子、CRISPR 基因扰动和真实治疗四类干预。",
+       "source": "Google DeepMind：Blog（RSS）",
+       "url": "https://aihot.news/items/dty6g0cbqyqw94lwnyc6r6qg2",
+       "original": "https://deepmind.google/blog/cellgemma-predicting-cell-responses-to-help-accelerate-cancer-research/"
+      },
+      {
+       "title": "阶跃星辰发布 Step 5 旗舰模型，600B 参数 Sparse MoE 架构",
+       "summary": "阶跃星辰（StepFun）正式发布旗舰模型 Step 5，主打智能体与日常生产力场景，早期版本曾以 HungerG 名称内测。",
+       "source": "X：阶跃星辰 StepFun (@StepFun_ai)",
+       "url": "https://aihot.news/items/v3h3v8b98rs158cldei2dgxf4",
+       "original": "https://x.com/StepFun_ai/status/2127593712020799889"
+      },
+      {
+       "title": "Ai2 发布开源深度研究智能体 DR Tulu 2 及模拟训练框架 DR-Anything",
+       "summary": "Ai2 发布 DR Tulu 2 开源深度研究智能体及自动构建模拟搜索环境的 DR-Anything 框架。",
+       "source": "Ai2 / Allen Institute for AI（RSS）",
+       "url": "https://aihot.news/items/iecwhia75qmpmniw0x32d4rst",
+       "original": "https://allenai.org/blog/dr-tulu2"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "SGLang 与 Miles 为 Amazon FMR 开源权重模型 Ergo 提供 Day-0 支持",
+       "summary": "Amazon Frontier Model Research 在 AWS re:Invent 发布首个开源权重 MoE 模型 Ergo（1.1T 总参数 / 55B 激活，面向 agentic coding 与专业工作，1M 上下文），SGLang 与 Miles 当天即支持推理和 RL 后训练。",
+       "source": "LMSYS Blog",
+       "url": "https://aihot.news/items/cgrb73k4azcri6c69f3iu066h",
+       "original": "https://www.lmsys.org/blog/2026-12-01-amazon-ergo"
+      },
+      {
+       "title": "DeepSeek 开源 DeepInfer 在华为昇腾上的生产级推理代码",
+       "summary": "深度求索开源 DeepInfer 在华为昇腾平台上的生产级推理代码，系统性优化核心算子、通信与内存管理、推理流程与任务调度，并已承接 DeepSeek V4.1 Flash 的大规模用户流量。",
+       "source": "公众号：DeepSeek（深度求索）",
+       "url": "https://aihot.news/items/ad7vg3afd3adoivb1d5xzzqcz",
+       "original": "https://mp.weixin.qq.com/s/8Y1J1SYx3F6qTCtIlD3pWg"
+      },
+      {
+       "title": "NVIDIA 联合 SpaceX 发布 Vera Rubin NVL72 太空计算平台",
+       "summary": "NVIDIA 在 GTC Washington, D.C. 宣布推出 NVIDIA Space Computing 平台，与 SpaceX 合作设计 Kyber Galaxy 轨道数据中心基础设施，把 Vera Rubin NVL72 计算能力带入轨道。",
+       "source": "NVIDIA：Newsroom（RSS）",
+       "url": "https://aihot.news/items/ffrrvz6zmq5axo865jlny7d6w",
+       "original": "https://nvidianews.nvidia.com/news/nvidia-launches-vera-rubin-nvl72-space-computing-platform-in-partnership-with-spacex"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "OpenAI 2000 亿美元融资推进受阻，上季度亏损约 135 亿美元令投资者迟疑",
+       "summary": "据 Financial Times 报道，OpenAI 计划中的 2000 亿美元融资推进困难，目标已从最初的 3000 亿美元下调，估值从至少 1.4 万亿美元降至 1.25 万亿美元，并延长了投资者的决定期限。",
+       "source": "The Decoder：AI News（RSS）",
+       "url": "https://aihot.news/items/sjeh2vj0mhhup2ktj4echfxxp",
+       "original": "https://the-decoder.com/openai-struggles-to-close-20-billion-funding-round-as-investors-balk-at-its-valuation-and-13-5-billion-loss/"
+      },
+      {
+       "title": "The Information：OpenAI 预计今年现金消耗达 450 亿美元，比 2 月预测高出 80%",
+       "summary": "据 The Information 报道，OpenAI 现预计今年现金消耗 450 亿美元，比 2 月预测的 250 亿美元高出 80%。主要驱动是到 2030 年约 7500 亿美元的计算支出计划，以及 Jalapeno 定制芯片和一款消费设备；营收也在增长，2026 年预测 350 亿美元，2027 年约 1050 亿美元。",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "url": "https://aihot.news/items/x2ksebjgu4ea86lagfzjt2rjq",
+       "original": "https://x.com/rohanpaul_ai/status/2127863965296595330"
+      },
+      {
+       "title": "NVIDIA 与 Cerebras 达成多年期合作，用分离式推理加速 Agent",
+       "summary": "NVIDIA 与 Cerebras 宣布多年期战略合作，将 NVIDIA 加速计算与 Dynamo 推理软件同 Cerebras Wafer Scale Engine 结合，通过分离式推理加速 Agent。",
+       "source": "NVIDIA：Newsroom（RSS）",
+       "url": "https://aihot.news/items/m5k2bdm2cm6fp01pjso1w4hxi",
+       "original": "https://nvidianews.nvidia.com/news/cerebras-and-nvidia-collaborate-to-accelerate-agentic-inference"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "AISI：GPT-6 Astra 与 GPT-6.2 Astra 攻破迄今最难网络靶场 Zero Energy",
+       "summary": "英国 AI Security Institute 发布博客称，GPT-6 Astra 和 GPT-6.2 Astra 在所有完成的运行中攻破其迄今最难的仿真网络靶场 Zero Energy，该靶场无预设攻击路径并与 NCSC 协商设计，GPT-5.6 Sol 则全部尝试失败。",
+       "source": "英国 AI Security Institute：Blog（网页）",
+       "url": "https://aihot.news/items/ealhuizdzcr8zma4n3sb315qg",
+       "original": "https://www.aisi.gov.uk/blog/gpt-6-astra-and-gpt-6-2-astra-solve-zero-energy-our-hardest-cyber-range-to-date"
+      },
+      {
+       "title": "Google Gemini 4 求解 3D Hadwiger 覆盖猜想，证明 8 个小副本足够覆盖任意 3D 凸体",
+       "summary": "Google Research 宣布 3D Hadwiger 覆盖猜想被解决：8 个更小副本总能覆盖任意 3D 凸体，此前的最优上界为 14，该问题自 1957 年开放至今。",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "url": "https://aihot.news/items/z4eqhh1qy74gpxp4ipt3pk2yo",
+       "original": "https://x.com/rohanpaul_ai/status/2127574901578207365"
+      },
+      {
+       "title": "Cloudflare 解释 Anthropic 格密码研究为何不影响现有后量子加密安全",
+       "summary": "Cloudflare 发文解释 Anthropic 关于格密码的四篇论文与 Lean 形式化结果为何不构成现实威胁，指出相关研究纯属理论，不影响已部署的 ML-KEM 和 ML-DSA 等后量子密码系统安全。",
+       "source": "Cloudflare AI 博客",
+       "url": "https://aihot.news/items/ozkgyrhgjproaq8kp1mpin5gf",
+       "original": "https://blog.cloudflare.com/pq-is-still-safe/"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-01",
    "generated_at": "2026-12-01T00:00:34.759Z",
@@ -2687,51 +2805,6 @@
     }
    ],
    "event_count": 6
-  },
-  {
-   "date": "2026-11-02",
-   "generated_at": "2026-11-02T00:00:35.685Z",
-   "window_start": "2026-11-01T00:00:00.000Z",
-   "window_end": "2026-11-02T00:00:00.000Z",
-   "lead": {
-    "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
-    "paragraph": "作者引述OpenAI凌晨更新的帮助文档称，从12月开始Plus和Pro用户的ChatGPT聊天与Codex用量将合并为同一Token额度，仅Instant聊天不受影响。作者回顾此前按条数计费的历史、一个月内Codex Pro额度先降后恢复的运营反复，以及社区在GitHub上提issue抗议的反应，认为合并与IPO预期下的算力成本压力有关。"
-   },
-   "url": "https://aihot.news/daily/2026-11-02",
-   "sections": [
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "OpenAI 12月起将ChatGPT与Codex合并为统一Token额度",
-       "summary": "作者引述OpenAI凌晨更新的帮助文档称，从12月开始Plus和Pro用户的ChatGPT聊天与Codex用量将合并为同一Token额度，仅Instant聊天不受影响。作者回顾此前按条数计费的历史、一个月内Codex Pro额度先降后恢复的运营反复，以及社区在GitHub上提issue抗议的反应，认为合并与IPO预期下的算力成本压力有关。",
-       "source": "公众号：数字生命卡兹克",
-       "url": "https://aihot.news/items/f6dxzur6d4pwjdhvm1x6m5rfp",
-       "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688028&idx=1&sn=e509269da2e0e0b4d4dfbb121b42204b"
-      }
-     ]
-    },
-    {
-     "label": "技巧与观点",
-     "items": [
-      {
-       "title": "OpenRouter 教程：用 Responses API 构建可在 Linux 沙箱验证 bug 的 AI 代码审查脚本",
-       "summary": "OpenRouter 发布教程，介绍一个 233 行、仅用标准库的 review.py，通过 Responses API 组合 Files API、Shell 沙箱工具和 Apply Patch 工具，把变更文件上传到托管 Linux 沙箱，让模型实际运行检查确认 bug 并返回 V4A 补丁。",
-       "source": "OpenRouter：Announcements（RSS）",
-       "url": "https://aihot.news/items/yww15c701iat30p8ttjf029ij",
-       "original": "https://openrouter.ai/blog/tutorials/ai-code-review/"
-      },
-      {
-       "title": "Claude Code 技巧：任务变难时输入 ultrathink 提升当前回合推理努力",
-       "summary": "Addy Osmani 分享 Claude Code 技巧：当任务比预期更难时，在 Claude 工作期间输入 ultrathink，可提升该回合剩余部分的推理努力，该功能适用于最新版本的终端。他引用 @dmwlff 的帖子，其中提到 ultrathink 已回归 Claude Code CLI，此前因显得怪异且可能令人困惑曾被关闭。",
-       "source": "X：Addy Osmani (@addyosmani)",
-       "url": "https://aihot.news/items/mhw3rtr5o13p5777y7el9tczk",
-       "original": "https://x.com/addyosmani/status/2116986087390486816"
-      }
-     ]
-    }
-   ],
-   "event_count": 3
   }
  ]
 }
