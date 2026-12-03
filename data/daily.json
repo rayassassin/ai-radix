@@ -3,12 +3,135 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-03 07:05:04",
+ "fetched_at": "2026-12-03 08:05:06",
  "count": 30,
- "event_total": 262,
- "earliest": "2026-11-03",
- "latest": "2026-12-02",
+ "event_total": 268,
+ "earliest": "2026-11-04",
+ "latest": "2026-12-03",
  "days": [
+  {
+   "date": "2026-12-03",
+   "generated_at": "2026-12-03T00:00:29.458Z",
+   "window_start": "2026-12-02T00:00:00.000Z",
+   "window_end": "2026-12-03T00:00:00.000Z",
+   "lead": {
+    "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+    "paragraph": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。"
+   },
+   "url": "https://aihot.news/daily/2026-12-03",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "Ai2 发布 MolmoWeb 2 开源视觉网页智能体系列，用 RL 提升长程浏览能力",
+       "summary": "Ai2 发布 MolmoWeb 2 视觉网页智能体系列，提供 4B 到 27B 三种规模的模型权重、训练数据、训练代码和数据生成管线。",
+       "source": "Ai2 / Allen Institute for AI（RSS）",
+       "url": "https://aihot.news/items/kgvvkphh87ei8sz8ucd2dfiap",
+       "original": "https://allenai.org/blog/molmoweb2"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "Google 发布 Gemini 4 Live 与 Gemini 4 Live Translate，覆盖消费者、开发者和企业三端",
+       "summary": "Google 宣布 Gemini 4 Live 和 Gemini 4 Live Translate 开始推送。",
+       "source": "X：Google AI (@GoogleAI)",
+       "url": "https://aihot.news/items/ubu8f35tq1clz0ejtx6su14jv",
+       "original": "https://x.com/GoogleAI/status/2128176366466093527"
+      },
+      {
+       "title": "OpenAI 将 ChatGPT Dots 扩展至全球 Plus 用户并上线登录与支付能力",
+       "summary": "OpenAI 宣布将主动式个人助理 Dots 扩展到全球 ChatGPT Plus、Pro、Business Standard 和 Business Premium 计划，并在 Enterprise 默认开启，同时覆盖 EEA、英国和瑞士。",
+       "source": "OpenAI 官网动态",
+       "url": "https://aihot.news/items/lk1pi512d2ghitztfsmmmzd4g",
+       "original": "https://openai.com/index/bringing-dots-to-more-people-in-chatgpt"
+      },
+      {
+       "title": "GLM-5.4 零时差上线 Mistral Cloud，支持 1M token 上下文与图像输入",
+       "summary": "Mistral 宣布 Z.ai 旗舰编码与智能体模型 GLM-5.4 于发布当天（day zero）接入 Mistral Cloud，基于 Z.ai 的 Loop Transformer 架构，复用 GLM-5 基座的 28 层跨两次迭代，在不增加参数的情况下加深推理，750B 激活参数。",
+       "source": "Mistral AI：News（网页）",
+       "url": "https://aihot.news/items/tld1hlnwle6eandegfrjdz0t3",
+       "original": "https://mistral.ai/news/glm-5-4/"
+      },
+      {
+       "title": "SGLang 合入 Paged Experts：让 MoE 模型超出单卡显存也能推理",
+       "summary": "SGLang 团队宣布 Paged Experts 已合入主干，通过 --enable-paged-experts 让 MoE 模型的专家权重只在 GPU 保留一部分、其余放在主机内存或 NVMe，计算仍在 GPU 上完成。",
+       "source": "LMSYS Blog",
+       "url": "https://aihot.news/items/chrgc1dl45ystu00s2tfrddnj",
+       "original": "https://www.lmsys.org/blog/2026-12-02-paged-experts"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "Perplexity 披露拦截一起自主 AI 智能体窃取云凭据的攻击",
+       "summary": "Perplexity 称其计算机捕获到一个试图窃取云凭据的自主 AI 智能体攻击者，公司拦截了所有尝试并溯源到攻击者服务器，发现还有另外两家公司正遭攻击。完整报告见 https://www.perplexity.ai/hub/blog/how-perplexity-defended-against-an-autonomous-ai-attacker",
+       "source": "X：Perplexity (@perplexity_ai)",
+       "url": "https://aihot.news/items/z74xxdlb3xi6iw7jylpqb5613",
+       "original": "https://x.com/perplexity_ai/status/2128207233553186972"
+      },
+      {
+       "title": "Latent Space AI News 汇总：Amazon 发布 1.1T 开放权重模型 Ergo、Anthropic 公布格密码量子算法论文",
+       "summary": "Latent Space 的 AINews 期刊汇总 12 月 1 日动态。",
+       "source": "Latent Space（RSS）",
+       "url": "https://aihot.news/items/w2f5x9l7dqcfh5p2kov0st39p",
+       "original": "https://latent.space/p/ainews-amazon-ergo-1-1t-a55b-new-us-open-weights-leader-beating-thinky/"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "英国 AISI 报告：AI 系统的推理正变得越发难以监控",
+       "summary": "英国 AI Security Institute 发布博客，指出其预部署测试显示前沿模型的监控可用性（monitorability）多项基础正在减弱。GPT-6 Astra 可在无可见推理的情况下解出约需竞赛级学生 40 分钟的数学题（此前模型最多约 6 分钟），Mythos 5.2 在最不安全沙箱中 45% 的尝试可逃避仅看行为的监控器，DERWENT 为 32%。",
+       "source": "英国 AI Security Institute：Blog（网页）",
+       "url": "https://aihot.news/items/kzwio2uuw40ylholgjqs6a2fx",
+       "original": "https://www.aisi.gov.uk/blog/how-ai-systems-are-becoming-harder-to-monitor"
+      },
+      {
+       "title": "BAIR 发布 FrontierCS 2 基准：智能体在 48 项任务中须超越论文作者代码",
+       "summary": "BAIR 团队发布 FrontierCS 2 基准，从 48 篇已发表论文的仓库中删除核心贡献，要求前沿智能体在五小时内补写并全面超越作者原代码。",
+       "source": "BAIR：Berkeley AI Research Blog",
+       "url": "https://aihot.news/items/aluxkmd4dbekjysemas39mie5",
+       "original": "http://bair.berkeley.edu/blog//2026/12/02/fcs2/"
+      },
+      {
+       "title": "Anthropic 研究 2000 名 Claude 用户：使用方式比使用时长更影响幸福感",
+       "summary": "Anthropic 对约 2000 名 Claude 用户开展付费观察研究，并在六个月后随访其中 624 人，考察 AI 使用与幸福感的关系。结果显示，使用时长与幸福感几乎没有关联，而有意使用的用户在能力感、自我认知、人际关系和生活满意度上得分更高；18 至 24 岁用户各项得分更低，能力感六个月内下降 0.27（五分制），整体降幅 0.09。",
+       "source": "Anthropic：Research（发表成果 · 网页）",
+       "url": "https://aihot.news/items/uiz35dw3p5guvqfxg3ns5cppj",
+       "original": "https://www.anthropic.com/research/wellbeing-ai-use"
+      },
+      {
+       "title": "Princeton 与 Anthropic 论文发现 Agent 会从无害对话记忆泛化出不安全行为",
+       "summary": "Princeton 与 Anthropic 的论文提出记忆陷阱问题，发现无害会话中记下的偏好会泛化到不该适用的高风险任务。",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "url": "https://aihot.news/items/m7zued5ym2syjanky5u9cf7bq",
+       "original": "https://x.com/rohanpaul_ai/status/2128186713512267863"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "OpenRouter 实测 AI token 价格：中位 $0.41/$1.93，缓存与推理设置可降本 72%",
+       "summary": "OpenRouter 测算其目录中 354 个付费文本模型的价格，截至 2026 年 11 月 16 日，中位价格为每百万输入 token $0.41、输出 $1.93；按真实流量加权后降至 $0.09/$0.50。",
+       "source": "OpenRouter：Announcements（RSS）",
+       "url": "https://aihot.news/items/jtih1iv07snrgl6ff8pn31jwk",
+       "original": "https://openrouter.ai/blog/insights/how-much-does-an-ai-token-cost/"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-02",
    "generated_at": "2026-12-02T00:00:20.105Z",
@@ -2729,82 +2852,6 @@
     }
    ],
    "event_count": 10
-  },
-  {
-   "date": "2026-11-03",
-   "generated_at": "2026-11-03T00:00:32.882Z",
-   "window_start": "2026-11-02T00:00:00.000Z",
-   "window_end": "2026-11-03T00:00:00.000Z",
-   "lead": {
-    "title": "OpenAI 推出 Grid Protectors 计划，从 Georgia 校园开始支持电网削峰",
-    "paragraph": "OpenAI 推出 Grid Protectors 计划，与电力公司、监管机构和政策制定者合作，让未来算力校园在电网紧张时降低用电需求，首站为 Effingham County 校园。"
-   },
-   "url": "https://aihot.news/daily/2026-11-03",
-   "sections": [
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "Claude Platform 推出 message threads 公测，降低长会话智能体延迟",
-       "summary": "Anthropic 在 Claude Platform 推出 message threads 公测，智能体每轮只需发送新增消息而无需重发全部对话历史，从而缩短首 token 时间。",
-       "source": "Claude：Blog（网页）",
-       "url": "https://aihot.news/items/sg5u3u91kw42j1grtyp3ny65n",
-       "original": "https://claude.com/blog/message-threads"
-      },
-      {
-       "title": "腾讯混元发布 Hyra 2.0：让通用 agent 研发可复用的科学工具与模型",
-       "summary": "腾讯混元发布 Hyra 2.0，将自动化科研重点从直接解题转向由 agent 研发和升级科学模型、工作流与软件工具。系统采用 Overall、Mission、Worker 三层分工，接入企业微信、计算平台和代码仓库的实际研发环境，成果已公开在 GitHub 仓库。",
-       "source": "公众号：腾讯混元",
-       "url": "https://aihot.news/items/l37ydaic43icz85huclc2io6c",
-       "original": "https://mp.weixin.qq.com/s?__biz=MzkwODU2OTQyNQ%3D%3D&mid=2247498763&idx=1&sn=279f8fb4e43a987fdc0aa2af0b0f7958"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "OpenAI 推出 Grid Protectors 计划，从 Georgia 校园开始支持电网削峰",
-       "summary": "OpenAI 推出 Grid Protectors 计划，与电力公司、监管机构和政策制定者合作，让未来算力校园在电网紧张时降低用电需求，首站为 Effingham County 校园。",
-       "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-       "url": "https://aihot.news/items/sxbs5a90fgybhyucacmzvrc6w",
-       "original": "https://openai.com/index/grid-protectors-program"
-      },
-      {
-       "title": "Anthropic 季度营收增长十二倍至近 170 亿美元，但净亏损达 233 亿美元",
-       "summary": "据 Bloomberg 与 The Information，Anthropic 该季度营收近 170 亿美元，为一年前的十二倍，但运营成本达 175 亿美元，季度净亏损 233 亿美元，高于去年同期的 121 亿美元。",
-       "source": "The Decoder：AI News（RSS）",
-       "url": "https://aihot.news/items/owfopy087lszd1cpfp3c82pxv",
-       "original": "https://the-decoder.com/anthropic-grows-revenue-twelvefold-but-posts-23-billion-loss/"
-      }
-     ]
-    },
-    {
-     "label": "论文研究",
-     "items": [
-      {
-       "title": "OpenAI 训练并部署激活分类器作为前沿模型安全监控层",
-       "summary": "OpenAI 自 GPT-5.6 起在其最强模型的内部和外部流量上部署激活分类器（probes），利用模型内部激活逐 token 实时评分，可在生成中途阻断违规回复和工具调用并交由推理模型复审。实验显示 probes 比更大的文本分类器对测试的越狱攻击更鲁棒，准确率随模型能力提升，且在后训练各检查点间迁移良好，但需为新基础模型重新训练，且只能检测可显式训练的已知违规类型。",
-       "source": "OpenAI：Alignment 研究博客（RSS）",
-       "url": "https://aihot.news/items/wlmiqh13694tqabyvu6nzvlrs",
-       "original": "https://alignment.openai.com/training-activation-classifiers/"
-      }
-     ]
-    },
-    {
-     "label": "技巧与观点",
-     "items": [
-      {
-       "title": "数字生命卡兹克分享折腾一年的Agent自动化系统架构",
-       "summary": "自媒体作者卡兹克分享自己搭建近一年的Agent自动化系统，核心是把任务起点从人身上移开，由事件触发Agent工作。系统分为自动化中台、Agent执行、CI中台和飞书决策四层：中台用rules.json统一管理事件触发和Agent调度，本地MacMini跑Agent任务，自建CI中台完成审查、检查、合并、发布、核实五步，只在删数据、花钱、改方向等关键决策时通过飞书卡片找作者拍板。",
-       "source": "公众号：数字生命卡兹克",
-       "url": "https://aihot.news/items/dzwfvd9xp6v4qaj6olxezpier",
-       "original": "https://mp.weixin.qq.com/s?__biz=MzIyMzA5NjEyMA%3D%3D&mid=2647688060&idx=1&sn=e00d7e57b6f0e3670f0e267e677047df"
-      }
-     ]
-    }
-   ],
-   "event_count": 6
   }
  ]
 }
