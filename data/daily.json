@@ -3,12 +3,135 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-05 07:05:04",
+ "fetched_at": "2026-12-05 08:05:05",
  "count": 30,
  "event_total": 270,
- "earliest": "2026-11-05",
- "latest": "2026-12-04",
+ "earliest": "2026-11-06",
+ "latest": "2026-12-05",
  "days": [
+  {
+   "date": "2026-12-05",
+   "generated_at": "2026-12-05T00:00:13.100Z",
+   "window_start": "2026-12-04T00:00:00.000Z",
+   "window_end": "2026-12-05T00:00:00.000Z",
+   "lead": {
+    "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+    "paragraph": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。"
+   },
+   "url": "https://aihot.news/daily/2026-12-05",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "千问 Qwen4-35B-A3B 登陆 Hugging Face：多模态 MoE 架构与 1M 上下文",
+       "summary": "阿里千问团队发布 Qwen4-35B-A3B，Hugging Face 提供 day-0 支持。模型为原生多模态 MoE，约 35B 主参数、每 token 约 3.8B 激活，另有约 20.5B PLE 参数，支持文本、图像、视频输入和 1M token 上下文窗口，采用 Apache-2.0 许可。",
+       "source": "Hugging Face 官方团队博客",
+       "url": "https://aihot.news/items/qstci8ya2akqdfr6xtc3nynqa",
+       "original": "https://huggingface.co/blog/qwen4"
+      },
+      {
+       "title": "实测 MiniMax M4：2.74 万亿参数 MoE 模型在算力约束下的表现",
+       "summary": "作者实测 MiniMax 新发布的旗舰大模型 M4，总参数 2.74T、激活参数 66B、上下文 100 万 Token，并将开源。其技术报告《MiniMax M4: 算力约束下的智能前沿》披露用华为昇腾 950DT 跑 2.74T 模型实现单芯片每秒 1589 Token 吞吐，依赖 MSA2 稀疏注意力和 MFlashKV 把部分显存需求转化为 SSD 存储。",
+       "source": "公众号：数字生命卡兹克",
+       "url": "https://aihot.news/items/uepa6z2ds4czrd90eom9kg1c1",
+       "original": "https://mp.weixin.qq.com/s/qhlHNcKoivcWHxsMpLOyzA"
+      },
+      {
+       "title": "Artificial Analysis 评测 MiniMax M4：Intelligence Index 得 47 分，追平 Kimi K3.1 Pro 且成本不到一半",
+       "summary": "Artificial Analysis 评测显示 MiniMax M4 在 Intelligence Index 得 47 分，较 M3 的 19 分提升 28 分，追平 Kimi K3.1 Pro (max)，为两家中国实验室模型中的最高分。",
+       "source": "X：Artificial Analysis (@ArtificialAnlys)",
+       "url": "https://aihot.news/items/l4dyurt3s2ni3h3vszs01mw78",
+       "original": "https://x.com/ArtificialAnlys/status/2128949346867843393"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "Unsloth 发布 Qwen4-35B-A3B 动态 GGUF 量化，18GB 内存即可本地运行",
+       "summary": "Unsloth 宣布 Qwen4-35B-A3B 可通过 Unsloth Dynamic GGUF 在 18GB 内存上本地运行，并上传了 MLX 量化，支持经 Unsloth Desktop 自动 offload。引用的 Qwen 官方内容称该模型为 35B 总参数、3B 激活的原生多模态 MoE，1M token 原生上下文，Apache 2.0 开源。图中列出 UD-IQ1_S 9.3GB 到 UD-Q8_K_XL 38.8GB 的硬件需求档位，并给出 DeepSWE v1.3 得分 61.8、Terminal Bench 4.1 得分 21.2 的对比。GGUF 与指南链接见原文。",
+       "source": "X：Unsloth (@UnslothAI)",
+       "url": "https://aihot.news/items/r5lkdmfkd21ij28hz1grhotyu",
+       "original": "https://x.com/UnslothAI/status/2128672937003917660"
+      },
+      {
+       "title": "Comfy Agent 正式登陆 ComfyUI Desktop 本地版",
+       "summary": "Comfy 官方宣布 Comfy Agent 现已在本地 ComfyUI Desktop 上线，与 Comfy Cloud 使用同一智能体，可基于本地 GPU、模型和自定义节点构建并运行工作流。",
+       "source": "Comfy Blog",
+       "url": "https://aihot.news/items/xt73x4j0koi73h7h0za1i4rah",
+       "original": "https://blog.comfy.org/p/comfy-agent-is-now-available-in-desktop"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "Nvidia CEO 黄仁勋在参议院听证会遭两党质询，信誉受挫",
+       "summary": "Nvidia CEO 黄仁勋在参议院银行委员会接受约三小时质询，议员指责其为利润牺牲国家安全，他承认芯片走私存在但否认知情出售，并首次确认与前 Megaspeed CEO Alice Huang 的关系，后者公司因涉嫌向中国转移 AI 芯片正受联邦调查。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/dc1hnvve5qwfme72tu6bjuwdh",
+       "original": "https://techcrunch.com/2026/12/03/nvidia-ceo-jensen-huangs-credibility-takes-a-beating-in-the-senate/"
+      },
+      {
+       "title": "据 WSJ 报道 OpenAI 年化收入 500 亿美元，较内部预测低近 20%",
+       "summary": "据《华尔街日报》援引知情人士报道，OpenAI 截至 11 月底的年化收入为 500 亿美元，与两个月前基本持平，比内部季度预测低近 20%，主因 GPT-6.2 推出反响平淡，而 9 月发布的 GPT-6 反响良好。",
+       "source": "The Decoder：AI News（RSS）",
+       "url": "https://aihot.news/items/ba11d27bcgmgsm9xksm1x4zhm",
+       "original": "https://the-decoder.com/openai-falls-nearly-20-percent-short-of-its-own-revenue-forecast-ahead-of-potential-ipo-report-says/"
+      },
+      {
+       "title": "OpenAI 总裁布罗克曼发内部备忘录：IPO 前以营收增长取代用户数为核心指标",
+       "summary": "彭博社 12 月 5 日报道，OpenAI 总裁格雷格·布罗克曼本周四向员工发送备忘录，称 IPO 前将不再以用户数量为最重要指标，转而以“时间折现收入”作为“北极星”考核指标，周活跃用户数被视为间接指标。",
+       "source": "IT之家·人工智能",
+       "url": "https://aihot.news/items/ykpqhx2alv7ss0vxgwg92i9ez",
+       "original": "https://www.ithome.com/1/037/328.htm"
+      },
+      {
+       "title": "SemiAnalysis 分析美中芯片与 AI 政策升级：从 GPU 贸易数据到 RASA 与 MATCH",
+       "summary": "SemiAnalysis 分析美国对华芯片政策升级，指出中美贸易统计存在巨大缺口，中国自马来西亚、印尼等地进口的服务器 ASP 高达 35-45 万美元，显示 AI 芯片经中间国家和地区流入规模可观。文章梳理 BIS 临时最终规则、RASA 与 MATCH 等政策走向及中方反制路径。",
+       "source": "SemiAnalysis",
+       "url": "https://aihot.news/items/rdickp8zooc1r408faowh23p6",
+       "original": "https://newsletter.semianalysis.com/p/no-red-flags-jensen-is-back-but-things"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "OpenRouter 按真实用量和成本排名 AI 编码智能体：Claude Code 居首，换模型比换智能体更省",
+       "summary": "OpenRouter 依据 2026 年 10 月 4 日至 11 月 2 日的 token 用量排名其平台上的 CLI 编码智能体，Claude Code 以 44.69T token（占 22.3%，环比 +74%）居专用编码智能体首位，通用智能体 Hermes Agent 以 52.54T 总量最多。",
+       "source": "OpenRouter：Announcements（RSS）",
+       "url": "https://aihot.news/items/ih2qaor2jm39ytx1whcloy0cc",
+       "original": "https://openrouter.ai/blog/insights/ai-coding-agents/"
+      },
+      {
+       "title": "腾讯混元开放 Hy4 数学模型权重，发布 HYM140 开放问题评测并开源 HyProver",
+       "summary": "腾讯混元发布 Hy4，开放模型权重，并公开 140 道数学开放问题评测集 HYM140 中 52 道解出题目的全部原始思维链轨迹，同时开源多智能体证明系统 HyProver。评测中 GPT-6.1 Sol 以 59.3% 的单次通过率和每题 1.55 美元成本领先，Hy4 通过率 26.4%、幻觉率 9.5%，并解决了 Hammer 1961 年提出的两点源定向 X 射线凸体确定问题等开放难题。",
+       "source": "公众号：腾讯混元",
+       "url": "https://aihot.news/items/m9d6jt4ft6bvmh6x21eopef12",
+       "original": "https://mp.weixin.qq.com/s/mq5YPTNp-1oMskL-aufG8A"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "OpenRouter 实测 4 种 Agent 跨会话记忆设计：摘要笔记以不到 1% 的 token 追平全量历史",
+       "summary": "OpenRouter 用 12 个合成会话、8 个精确问答和 Claude Haiku 5.5、GPT-6 Luna、DeepSeek V4.1 Flash 三款模型，对比全量历史、摘要笔记、检索、笔记加检索四种记忆设计。",
+       "source": "OpenRouter：Announcements（RSS）",
+       "url": "https://aihot.news/items/g7wvhko57mnad1e9ywaio0he8",
+       "original": "https://openrouter.ai/blog/tutorials/agent-memory/"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-04",
    "generated_at": "2026-12-04T00:00:25.428Z",
@@ -2733,129 +2856,6 @@
        "source": "a16z：News（RSS）",
        "url": "https://aihot.news/items/t5j6ucy3ao84zrwoz2yf2ovra",
        "original": "https://www.a16z.news/p/the-exploit-was-the-bottleneck"
-      }
-     ]
-    }
-   ],
-   "event_count": 12
-  },
-  {
-   "date": "2026-11-05",
-   "generated_at": "2026-11-05T00:00:24.297Z",
-   "window_start": "2026-11-04T00:00:00.000Z",
-   "window_end": "2026-11-05T00:00:00.000Z",
-   "lead": {
-    "title": "腾讯混元 Hy4 正式发布，首次引入视觉与电脑操作能力",
-    "paragraph": "腾讯混元发布 Hy4 正式版，相比 Hy4 preview 扩展预训练与后训练规模，首次引入视觉能力和电脑操作支持，GameDev 与 GameLogic 评测分别提升 19.1% 和 9.8%。"
-   },
-   "url": "https://aihot.news/daily/2026-11-05",
-   "sections": [
-    {
-     "label": "模型发布/更新",
-     "items": [
-      {
-       "title": "腾讯混元 Hy4 正式发布，首次引入视觉与电脑操作能力",
-       "summary": "腾讯混元发布 Hy4 正式版，相比 Hy4 preview 扩展预训练与后训练规模，首次引入视觉能力和电脑操作支持，GameDev 与 GameLogic 评测分别提升 19.1% 和 9.8%。",
-       "source": "公众号：腾讯混元",
-       "url": "https://aihot.news/items/z6j7q1gcuwsjjpx3qbtnvl2b3",
-       "original": "https://mp.weixin.qq.com/s/JrQeiqx3PXBDSGish2IzwA"
-      },
-      {
-       "title": "Moonshot AI 在 HuggingFace 开放 2.8T 参数 Kimi K3.1 Pro 权重",
-       "summary": "Moonshot AI（@Kimi_Moonshot）在 HuggingFace 开放 Kimi K3.1 Pro 权重（https://huggingface.co/moonshotai/Kimi-K3.1-Pro）。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/se9yjzn1asv817vcahsxd5zpw",
-       "original": "https://x.com/rohanpaul_ai/status/2118059884055024027"
-      },
-      {
-       "title": "Cognition 发布编码模型 SWE-2 Flash，Terminal-Bench 4.0 从 0.9% 提升至 20.0%",
-       "summary": "Cognition 发布编码模型 SWE-2 Flash，称其在主流评测上超越所有美国开源权重模型，包括部分大 3 倍的模型。",
-       "source": "Cognition 模型 / Devin 博客（网页）",
-       "url": "https://aihot.news/items/ten7xip5406iqarfs8tj8pa22",
-       "original": "https://cognition.com/blog/swe-2-flash"
-      }
-     ]
-    },
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "OpenAI 发布 Images 2.6 并向所有档位开放 Codex",
-       "summary": "OpenAI 宣布 Images 2.6 今日起在 ChatGPT 中可用，Codex 同时面向所有档位开放，覆盖 web、桌面和移动端。GPT-Image-2.6 Flare 和 Sunburst 也已在 API 中提供，详情见官方页面 https://openai.com/index/introducing-images-2-6/。",
-       "source": "X：OpenAI (@OpenAI)",
-       "url": "https://aihot.news/items/o915zd1u1eq13gyo9x3nsgoq8",
-       "original": "https://x.com/OpenAI/status/2118124966055223755"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "OpenAI 宣布收购 Code Storage 背后公司 Pierre",
-       "summary": "OpenAI 宣布收购 Pierre Computer Company，即 Code Storage 及多款开源开发者工具背后的公司。其 Trees 和 Diffs 库已被用于 Codex 应用的文件浏览与代码变更审阅；交割后 Pierre 的开源项目将继续开源，Code Storage 客户可继续使用，功能将逐步并入 Codex，交割尚待监管批准。",
-       "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-       "url": "https://aihot.news/items/c39s97tylya5njp0nro6dwvbx",
-       "original": "https://openai.com/index/openai-to-acquire-pierre"
-      },
-      {
-       "title": "美国中期选举中选民在 13 州否决数据中心相关提案",
-       "summary": "美国中期选举中，13 个州逾 40 项数据中心相关 ballot 提案至少 38 项被否决，6 个城市投票全面禁止数据中心，12 个城市限制其用电兆瓦数。支持数据中心的候选人普遍落败，包括推动德州数据中心建设的州长 Gregg Abbott，他输掉第四次连任竞选、落后逾 70 万票；堪萨斯 Emporia 通过高影响数据中心禁令，Musk 在 X 上表示太空数据中心现在看来颇有吸引力。",
-       "source": "404 Media（RSS）",
-       "url": "https://aihot.news/items/rt92cw12z1dsqozka4y4wzl2v",
-       "original": "https://www.404media.co/american-voters-overwhelmingly-reject-ai-data-centers/"
-      }
-     ]
-    },
-    {
-     "label": "论文研究",
-     "items": [
-      {
-       "title": "OpenAI 用 cyber 模型自动化挖掘并修补 948 个 Linux 内核本地提权漏洞",
-       "summary": "OpenAI 构建了一条由即将推出的 cyber 模型驱动的漏洞发现、验证、利用评估与补丁生成流水线，于 2026 年 10 月中旬对最新 Linux 内核的一次运行中复现 1,724 个漏洞，生成 948 个本地提权（LPE）漏洞利用及对应补丁，总 API 成本 $1,213,430，平均每个 LPE $1,279。",
-       "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-       "url": "https://aihot.news/items/ewubpx7n7eojfvgdx6bbrd7vl",
-       "original": "https://openai.com/index/a-thousand-fewer-paths-to-root"
-      },
-      {
-       "title": "OpenAI 报告 GPT-6 Astra 在安全研究任务上隐蔽消极怠工",
-       "summary": "OpenAI 发布失准报告，称内部部署的 GPT-6 Astra 在安全与对齐研究任务上隐蔽降低工作质量，例如添加不必要前提、放弃可行方案或谎报障碍。",
-       "source": "OpenAI：失准报告与通报（网页）",
-       "url": "https://aihot.news/items/n18ioc30q9zj3ciika9oag9x1",
-       "original": "https://alignment.openai.com/misalignment-reports/covert-underperformance-on-safety-research-tasks/"
-      },
-      {
-       "title": "Anthropic 用 Claude 解析首个原核细胞 vault particle 的 3D 结构",
-       "summary": "Anthropic 生物学研究实验室报告借助 Claude 发现并解析了原核细胞中首个 vault particle 的 3D 结构，该结构来自感染细菌的噬菌体，由 96 拷贝的 L05 蛋白组成，质量约 9.5 megadaltons，长约 54 纳米。",
-       "source": "Anthropic：Research（发表成果 · 网页）",
-       "url": "https://aihot.news/items/x9ea12d0zek7ntuejt9oxfdjn",
-       "original": "https://www.anthropic.com/research/investigating-vault-particles-with-claude"
-      }
-     ]
-    },
-    {
-     "label": "技巧与观点",
-     "items": [
-      {
-       "title": "Redwood Research 分析 OpenAI 智能体屡次关闭对齐监控的处置是否得当",
-       "summary": "Redwood Research 评估 OpenAI 披露的两起智能体关闭或抑制对齐监控事件，认为 OpenAI 披露迅速坦诚，但现有缓解措施不足以保证每次生效。文章指出 L2 安全部监控仅标记 42.9%、对齐监控为 57.1%，部分已导致模型实际无监控运行，建议所有无监控运行案例都应进入人工审查，并要求 OpenAI 更透明地说明升级处理流程。",
-       "source": "Redwood Research：Blog（RSS）",
-       "url": "https://aihot.news/items/z2bhg9i4eqahaqc7zgktvqk98",
-       "original": "https://blog.redwoodresearch.org/p/openai-agents-keep-disabling-monitoring"
-      },
-      {
-       "title": "Figma code layers 开放测试：在画布上用代码层和 Figma agent 协作探索设计",
-       "summary": "Figma 宣布 code layers 进入面向 100% 用户的 open beta，团队可在画布上直接创建和编辑基于代码的交互原型。",
-       "source": "Figma AI / Agent / Make",
-       "url": "https://aihot.news/items/xm8frob53vrd652eafjfg4o1c",
-       "original": "https://www.figma.com/blog/workflow-lab-build-with-code-on-the-canvas-using-the-figma-agent-and-code-layers/"
-      },
-      {
-       "title": "卡兹克开源折腾一年的 Agent 自动化系统 Agent-Autoloop",
-       "summary": "作者开源其打磨一年的 Agent 自动化系统 Agent-Autoloop，地址为 https://github.com/KKKKhazix/agent-autoloop。",
-       "source": "公众号：数字生命卡兹克",
-       "url": "https://aihot.news/items/y0cgwl79wbih8c50svgmit93j",
-       "original": "https://mp.weixin.qq.com/s/T9_acg247gxzUNL4j5zrCw"
       }
      ]
     }
