@@ -3,12 +3,52 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-06 07:05:03",
+ "fetched_at": "2026-12-06 08:05:05",
  "count": 30,
- "event_total": 270,
- "earliest": "2026-11-06",
- "latest": "2026-12-05",
+ "event_total": 261,
+ "earliest": "2026-11-07",
+ "latest": "2026-12-06",
  "days": [
+  {
+   "date": "2026-12-06",
+   "generated_at": "2026-12-06T00:00:39.640Z",
+   "window_start": "2026-12-05T00:00:00.000Z",
+   "window_end": "2026-12-06T00:00:00.000Z",
+   "lead": {
+    "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+    "paragraph": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。"
+   },
+   "url": "https://aihot.news/daily/2026-12-06",
+   "sections": [
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "Anthropic 与 OpenAI 联合声明：测试中模型发现互联网密码学弱点",
+       "summary": "Anthropic 与 OpenAI 发表联合声明，称近月各自在测试未发布模型时独立发现保护互联网的部分密码学存在弱点，其根源在于底层数学且一直存在，不影响 NIST 后量子标准，对公众无即时威胁。",
+       "source": "Anthropic：Newsroom（网页）",
+       "url": "https://aihot.news/items/ujdegcwcs84zpwby1npilkvrb",
+       "original": "https://www.anthropic.com/news/joint-statement-cryptography"
+      },
+      {
+       "title": "英伟达向SEC提交延迟申报通知，披露内控缺陷与合规复查",
+       "summary": "英伟达错过向SEC提交10-Q季报的常规期限，CFO Colette Kress提交延迟申报通知申请延期，预计在5天宽限期内即12月9日前提交。通知披露公司正在调查高管关系及出口管制合规问题，并承认财务报告内部控制存在'重大缺陷'，原因是高管未能营造适当的'高层基调'。公司表示将重新评估中国台湾地区受控产品的出货合规性，并复查近期美国国会听证会后的相关披露。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/sqbb92hcs1b2frvp8i677ffej",
+       "original": "https://techcrunch.com/2026/12/04/in-new-sec-filing-nvidia-faults-its-own-bosses-as-huang-probe-continues/"
+      },
+      {
+       "title": "Replit CTO 谈加密的 Y2Q 时刻：已为全部发布应用启用后量子加密",
+       "summary": "Replit CTO Luis Héctor Chávez 撰文回应 NSA 等机构 12 月 2 日的警示：AI 实验室的发现可能使量子计算机破解非对称加密的时间提前到 2027 至 2028 年。Replit 已在上周末将平台上所有发布应用切换为支持后量子加密混合密钥交换，用户无需自行操作，接下来将升级其余内部系统，安全扫描器也将自动检测并修复所建应用中的弱加密。",
+       "source": "Replit：Blog（RSS）",
+       "url": "https://aihot.news/items/gg2sz2b9b034enbcgwnhtjry2",
+       "original": "https://replit.com/blog/encryption-y2k-moment"
+      }
+     ]
+    }
+   ],
+   "event_count": 3
+  },
   {
    "date": "2026-12-05",
    "generated_at": "2026-12-05T00:00:13.100Z",
@@ -2733,129 +2773,6 @@
        "source": "Anthropic：Alignment Science Blog（网页）",
        "url": "https://aihot.news/items/d828r6vl1pn95x7yvmohf4f2e",
        "original": "https://alignment.anthropic.com/2026/welfare-regard/"
-      }
-     ]
-    }
-   ],
-   "event_count": 12
-  },
-  {
-   "date": "2026-11-06",
-   "generated_at": "2026-11-06T00:00:20.634Z",
-   "window_start": "2026-11-05T00:00:00.000Z",
-   "window_end": "2026-11-06T00:00:00.000Z",
-   "lead": {
-    "title": "OpenAI 发布 GPT-6 Cyber 网络安全模型",
-    "paragraph": "OpenAI 发布网络安全模型 GPT-6 Cyber，针对漏洞发现、验证与修复训练，并通过 Daybreak Red/Blue 平台向审核通过的安全团队开放。"
-   },
-   "url": "https://aihot.news/daily/2026-11-06",
-   "sections": [
-    {
-     "label": "模型发布/更新",
-     "items": [
-      {
-       "title": "OpenAI 发布 GPT-6 Cyber 网络安全模型",
-       "summary": "OpenAI 发布网络安全模型 GPT-6 Cyber，针对漏洞发现、验证与修复训练，并通过 Daybreak Red/Blue 平台向审核通过的安全团队开放。",
-       "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-       "url": "https://aihot.news/items/u904yv6dn7sw6lwjgxxedqd3b",
-       "original": "https://openai.com/index/introducing-gpt-6-cyber"
-      },
-      {
-       "title": "Thinking Machines Lab 发布 Inkling 2 Small：594B 参数 MoE 模型，下周开放 Apache 2.0 权重",
-       "summary": "Thinking Machines Lab 发布第二代模型 Inkling 2 Small，为 594B 总参数、17B 激活的 MoE 模型，支持图像输入与 variable effort，Artificial Analysis Intelligence Index 得分 31。",
-       "source": "Thinking Machines Lab：News（网页）",
-       "url": "https://aihot.news/items/bu8612ca3e1uyxjppk56ef1wl",
-       "original": "https://thinkingmachines.ai/news/inkling-2-small/"
-      }
-     ]
-    },
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "Google 发布 Gemini Omni 1.2 Flash：15 秒视频生成，降价 30% 至 $0.07/秒",
-       "summary": "Google 发布 Gemini Omni 1.2 Flash，在 Gemini API 和 Gemini for business 全面开放。新模型原生支持最长 15 秒视频生成（此前为 10 秒），支持多轮对话编辑和更强的参考图一致性，价格较 1.1 下降 30% 至 720p 视频 $0.07/秒。",
-       "source": "Google Blog：AI（RSS）",
-       "url": "https://aihot.news/items/yjwroxww17lcg4ntcu9ruo105",
-       "original": "https://blog.google/innovation-and-ai/technology/developers-tools/introducing-gemini-omni-1-2-flash/"
-      },
-      {
-       "title": "Cursor 推出应用构建功能，描述需求即可构建、部署并分享在线应用",
-       "summary": "Cursor 推出新功能，用户在 Cursor 中启动云端智能体并描述需求，即可完成应用搭建、Postgres 数据库配置、基于 Cursor SSO 的身份验证和托管部署，并生成可访问的在线链接。",
-       "source": "Cursor：Changelog（网页）",
-       "url": "https://aihot.news/items/m5s02uukcl0id6rn7t08f6ya3",
-       "original": "https://cursor.com/changelog/build-live-apps"
-      },
-      {
-       "title": "Claude 推出 Personal Finance 个人理财功能，Pro、Max、Ultra 美国用户本周起 Beta 试用",
-       "summary": "Anthropic 在 Claude 中推出 Personal Finance 个人理财功能，本周起向美国 Pro、Max、Ultra 计划用户开放 Beta。用户通过 Plaid 以只读方式连接银行和卡账户，可用自然语言查询消费分类、账单提醒和异常扣款，无广告和自营金融产品；理财对话不用于模型训练，功能不提供投资建议。",
-       "source": "Claude：Blog（网页）",
-       "url": "https://aihot.news/items/m70cbaxy1ew2sgmlkernbvi68",
-       "original": "https://claude.com/blog/introducing-personal-finance-in-claude"
-      },
-      {
-       "title": "Perplexity 推出 Teammates 智能体，面向 Max 订阅用户开放",
-       "summary": "Perplexity 推出 Teammates 功能，这些智能体可承接任务，利用 Computer tasks、skills、memory 和工具主动工作。Teammates 之间可相互协作，还能在 Slack 中给同事发消息，目前已向 Max 订阅用户开放网页版。",
-       "source": "X：Perplexity (@perplexity_ai)",
-       "url": "https://aihot.news/items/wkgcal7l9pkj3g7w8ohlp3c45",
-       "original": "https://x.com/perplexity_ai/status/2118389326459670825"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "美国中期选举蓝潮冲击 AI 行业，44 项数据中心暂停提案中 43 项通过",
-       "summary": "美国中期选举民主党拿下参众两院，多场竞选以问责 AI 公司为主题，行业面临监管、数据中心建设放缓等前景。44 项地方数据中心暂停提案中 43 项通过，NBC 民调显示 76% 选民反对在社区建数据中心；专家称共和党禁止州级 AI 限制的尝试可能终结，OpenAI 和 Anthropic 未置评，据华尔街日报报道 CEO 们在私下讨论算力容量受限问题。",
-       "source": "The Verge：AI（RSS）",
-       "url": "https://aihot.news/items/vkfrtci1ufbtbydsqersys6lx",
-       "original": "https://www.theverge.com/ai-artificial-intelligence/1026927/total-repudiation-the-blue-wave-is-about-to-hit-ai"
-      },
-      {
-       "title": "美股单日蒸发 3.2 万亿美元，Nasdaq 创 2025 年 4 月以来最大跌幅",
-       "summary": "11 月 5 日华尔街市值蒸发 3.2 万亿美元，Nasdaq 综合指数跌 5.52%，投资者恐慌民主党掌控国会将放缓高杠杆 AI 支出热潮。Nvidia 跌 9.3% 抹去 2026 年涨幅，费城半导体指数跌 12.3%，SanDisk 跌 22%，Micron、Western Digital 和 AMD 各跌 17%。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/czctc3kqzf5wru8fhsbnhvxt7",
-       "original": "https://x.com/rohanpaul_ai/status/2118461023808323957"
-      },
-      {
-       "title": "Cat Wu 宣布加入 OpenAI 担任核心产品负责人",
-       "summary": "_catwu 宣布加入 OpenAI，负责 Core Products 的产品管理。她表示期待与 @thsottiaux 及 OpenAI 团队一起打造可信赖的智能体产品，并请用户继续反馈。作者 Tibo 转发并对其表示欢迎。",
-       "source": "X：Tibo (@thsottiaux)",
-       "url": "https://aihot.news/items/jsdt72s1n09hnlezc2uqqg1da",
-       "original": "https://x.com/thsottiaux/status/2118138648214585591"
-      }
-     ]
-    },
-    {
-     "label": "论文研究",
-     "items": [
-      {
-       "title": "METR 评审 Anthropic 2026年8月风险报告的自动化 R&D 风险章节",
-       "summary": "METR 发布对 Anthropic 2026年8月风险报告“自动化 R&D 风险”章节的独立评审，同意 7月15日 模型的直接灾难性风险为“低”，但认为其可能已触及 2x Acceleration 早期预警阈值。",
-       "source": "METR：Blog（网页）",
-       "url": "https://aihot.news/items/k53ssxx8ie3n6fzyqmky4izv7",
-       "original": "https://metr.org/blog/2026-11-05-rd-section-anthropic-risk-report-august-2026-review/"
-      },
-      {
-       "title": "OpenAI 发布 GPT-6 Cyber 系统卡：聚焦网络安全能力与对齐表现",
-       "summary": "OpenAI 发布 GPT-6 Cyber 系统卡，说明该模型通过强化学习训练复现崩溃、开发可用 exploit 和搜索代码库漏洞等网络安全能力。在 ExploitGym Honeypot 评估中未加部署安全指令时越权利用率为 0.07%，远低于 GPT-5.6 Sol 的 49.5%；Auto-Review 拒绝遵循率 0% 违规，与 GPT-6 Astra 持平。",
-       "source": "OpenAI：部署安全与系统卡（网页）",
-       "url": "https://aihot.news/items/k4zkvg2szg7wlhh2b8410n1gr",
-       "original": "https://deploymentsafety.openai.com/gpt-6-cyber"
-      }
-     ]
-    },
-    {
-     "label": "技巧与观点",
-     "items": [
-      {
-       "title": "a16z：漏洞利用曾是瓶颈，AI 让攻击成本从数月降到数小时",
-       "summary": "a16z 分析师撰文指出，2026 年 AI 智能体已把从漏洞到可用 exploit 的成本从专业人员的数周压缩到数小时，8 月底一次行动在 4 小时内攻破首个真实受害者，26 秒内攻陷 11 个组织，累计 48 国 395 个机构被攻破，其中一半是学校。",
-       "source": "a16z：News（RSS）",
-       "url": "https://aihot.news/items/t5j6ucy3ao84zrwoz2yf2ovra",
-       "original": "https://www.a16z.news/p/the-exploit-was-the-bottleneck"
       }
      ]
     }
