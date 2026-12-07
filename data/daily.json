@@ -3,12 +3,85 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-07 07:05:03",
+ "fetched_at": "2026-12-07 08:05:04",
  "count": 30,
- "event_total": 261,
- "earliest": "2026-11-07",
- "latest": "2026-12-06",
+ "event_total": 256,
+ "earliest": "2026-11-08",
+ "latest": "2026-12-07",
  "days": [
+  {
+   "date": "2026-12-07",
+   "generated_at": "2026-12-07T00:00:11.985Z",
+   "window_start": "2026-12-06T00:00:00.000Z",
+   "window_end": "2026-12-07T00:00:00.000Z",
+   "lead": {
+    "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+    "paragraph": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。"
+   },
+   "url": "https://aihot.news/daily/2026-12-07",
+   "sections": [
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "Clay 数学研究所认可 Anthropic 数学家黎曼猜想证明的历史意义，但暂不发放百万美元奖金",
+       "summary": "Clay 数学研究所称 Anthropic 数学家 Levent Alpöge 经形式化验证的黎曼猜想证明是具有巨大历史意义的时刻，但仅靠形式化验证不足以获得 100 万美元千禧年大奖，还须数学家真正理解证明并获得广泛接受。",
+       "source": "The Decoder：AI News（RSS）",
+       "url": "https://aihot.news/items/is5kvohl0trevkcn7y0exjn48",
+       "original": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/"
+      },
+      {
+       "title": "消息称 NSA 拟大范围限制 AI 密码学研究，谷歌、OpenAI 及 Anthropic 已暂停相关研究",
+       "summary": "据路透社 12 月 6 日报道，美国国家安全局（NSA）拟对 AI 企业密码学研究推出大范围限制，包括要求从业者持安全许可、限制商用 AI 搜寻加密漏洞、重大发现先交 NSA 审阅。",
+       "source": "IT之家·人工智能",
+       "url": "https://aihot.news/items/grgwbls2gm409v4vnzh5el8g9",
+       "original": "https://www.ithome.com/1/037/798.htm"
+      },
+      {
+       "title": "Hugging Face CEO Clément Delangue 分享 CBS Face the Nation 采访视频",
+       "summary": "Hugging Face CEO Clément Delangue 转发自己在 CBS Face the Nation 节目接受 Margaret Brennan 采访的视频。他表示采访时间太短，没能谈到开源 AI 等其他重要话题。引用内容提到 Hugging Face 是一家人工智能公司，正处于被 Nvidia 收购的过程中。",
+       "source": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
+       "url": "https://aihot.news/items/xxoh229389ls5p4v77o8sx32a",
+       "original": "https://x.com/ClementDelangue/status/2129624519023469036"
+      },
+      {
+       "title": "François Chollet 称 ECC 已被削弱，256 bit 及以下应视为不安全",
+       "summary": "François Chollet 转引 Anthropic 与 OpenAI 关于密码学近期进展的联合声明，称 ECC 已被破解或削弱。他表示 256 bit 及以下强度应视为不安全，用相当有限的算力即可破解，攻击不仅理论可行而且具备现实操作性。",
+       "source": "X：Francois Chollet (@fchollet)",
+       "url": "https://aihot.news/items/ky4elc2n99ufxed6nny04x6q0",
+       "original": "https://x.com/fchollet/status/2129285542634570186"
+      },
+      {
+       "title": "YouTube 宣布不再为纯 AI 生成曲目支付音乐订阅分成",
+       "summary": "Mustafa Suleyman 转引 YouTube CEO Neal Mohan 的公告，YouTube 将停止为 100% AI 生成的曲目支付音乐订阅分成，让收益流向真人创作者。同时推出帮助艺人查找并要求下架模仿其嗓音的 AI 歌曲、在推荐中优先真人音乐并减少低质 AI 曲目。",
+       "source": "X：Mustafa Suleyman（Microsoft AI CEO） (@mustafasuleyman)",
+       "url": "https://aihot.news/items/t8i5y93eswhnsvizx4fpohrm6",
+       "original": "https://x.com/mustafasuleyman/status/2129628585657094295"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "Anthropic 员工实测 Claude Code /goal：Stop hook 驱动目标检查直到条件达成",
+       "summary": "Ado Kukic 演示 Claude Code 的 /goal 底层是会话级 Stop prompt hook，检查器读取目标和对话，每次拒绝继续都附带引导下一轮的理由。",
+       "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+       "url": "https://aihot.news/items/esdmdcb323qh4itvayb0zzlpp",
+       "original": "https://x.com/adocomplete/status/2129653467438624817"
+      },
+      {
+       "title": "Anthropic 演示 Advent of Claude 第5天：让 Artifacts 直接调用 Claude",
+       "summary": "Anthropic 开发者关系员工 Ado Kukic 在 Advent of Claude 2026 第5天的视频中演示，一个 Artifact 可以直接调用 Claude 本身。用户只要要求一个游戏、导师或教练，生成的页面就能回应用户输入并动态调整，全程无需接触 API key，也不需要任何托管。",
+       "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+       "url": "https://aihot.news/items/ld81vvm5nmclj5b1cr9tebahi",
+       "original": "https://x.com/adocomplete/status/2129365260142551501"
+      }
+     ]
+    }
+   ],
+   "event_count": 7
+  },
   {
    "date": "2026-12-06",
    "generated_at": "2026-12-06T00:00:39.640Z",
@@ -2660,124 +2733,6 @@
     }
    ],
    "event_count": 1
-  },
-  {
-   "date": "2026-11-07",
-   "generated_at": "2026-11-07T00:00:08.835Z",
-   "window_start": "2026-11-06T00:00:00.000Z",
-   "window_end": "2026-11-07T00:00:00.000Z",
-   "lead": {
-    "title": "Bloomberg：OpenAI 完成 110 亿美元融资首批到账，估值达 1.25 万亿美元",
-    "paragraph": "据 Bloomberg，OpenAI 完成 110 亿美元新融资，这是估值 1.25 万亿美元一轮的首笔资金。投资者当日已打款，剩余部分总额最高 200 亿美元，预计数周内到账。"
-   },
-   "url": "https://aihot.news/daily/2026-11-07",
-   "sections": [
-    {
-     "label": "模型发布/更新",
-     "items": [
-      {
-       "title": "百度发布 ERNIE-5.5-Flash-Base 开源 Base 模型，280B 总参数每 token 激活 14B",
-       "summary": "百度文心团队发布 ERNIE-5.5-Flash-Base，在 Hugging Face 开放预训练终点 Base 权重，提供 FP8 与 BF16 两种 safetensors。",
-       "source": "百度文心 ERNIE 官方博客",
-       "url": "https://aihot.news/items/r3360gkpmqpyyt2ii9cp1k9rz",
-       "original": "https://ernie.baidu.com/zh/release/ernie-5-5-flash-base/"
-      },
-      {
-       "title": "蚂蚁百灵发布 Ling-3.2-flash：原生多模态，560B 总参数单步激活 25B",
-       "summary": "蚂蚁百灵发布原生多模态模型 Ling-3.2-flash，总参数 560B、单步激活 25B，支持 1M 原生长上下文，重点强化视觉反馈自检与异常自适应恢复能力。",
-       "source": "公众号：蚂蚁百灵（Ling）",
-       "url": "https://aihot.news/items/apnpwouw9phkt81pijcxcl1a1",
-       "original": "https://mp.weixin.qq.com/s/k1AUP6MNS0zqtcc92idrcg"
-      }
-     ]
-    },
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "OpenRouter 发布新一代 Auto Router 与 Auto Code 路由器",
-       "summary": "OpenRouter 发布新一代 Auto Router，并推出专为编码场景的 Auto Code（openrouter/auto-code），替换 openrouter/auto 即可使用。",
-       "source": "OpenRouter：Announcements（RSS）",
-       "url": "https://aihot.news/items/ed4gnfu2f09xz5t7ur690iadn",
-       "original": "https://openrouter.ai/blog/announcements/auto-and-auto-code-routers/"
-      },
-      {
-       "title": "Meta 在 Muse 应用中推出 spaces 自定义个性化体验",
-       "summary": "Meta 推出 spaces，一种在 Muse 内通过描述想法构建个性化体验的交互方式，例如节日礼物追踪、每日文字游戏或 DIY 规划板。用户可随用随调整、决定空间在 Muse 中的位置和出现时间，连接应用后空间会在后台自动更新；spaces 从今日起在 Muse 全部可用地区开放，Meta 还在探索分享空间以支持协作，并向 Muse 推出基于 Muse Wonder 训练的专用模型版本。",
-       "source": "Meta：Newsroom · AI（RSS）",
-       "url": "https://aihot.news/items/f3hogz1c4bmgbcwblqblumxpv",
-       "original": "https://about.fb.com/news/2026/11/introducing-spaces-customize-muse-app/"
-      },
-      {
-       "title": "Cursor 推出与智能体的实时语音聊天",
-       "summary": "Cursor 推出与智能体的实时语音聊天功能，可用语音提出更改、询问进展并听取智能体播报的简短进度。语音聊天支持智能体窗口、IDE、Web 端和 iOS，可搜索历史消息和通话、在多个 worker 间切换，iOS 上还支持“Hey Siri, call Cursor”发起通话。",
-       "source": "Cursor：Changelog（网页）",
-       "url": "https://aihot.news/items/nzxzrjiqbmjkybz85mcylo2xo",
-       "original": "https://cursor.com/changelog/voice-chat"
-      },
-      {
-       "title": "Amp 发布 spaces：由单个 Agent 自动生成和协调多线程的协作空间",
-       "summary": "Amp 今日推出 spaces，一种与 Agent 和团队协作的新方式。每个 space 是与单个 Agent 的对话，由它负责为用户生成和协调其他 Agent 线程，无需自己创建和组织线程。",
-       "source": "Amp Chronicle",
-       "url": "https://aihot.news/items/w59f8d3md3ct7dj9akyn599dz",
-       "original": "https://ampcode.com/news/spaces"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "Bloomberg：OpenAI 完成 110 亿美元融资首批到账，估值达 1.25 万亿美元",
-       "summary": "据 Bloomberg，OpenAI 完成 110 亿美元新融资，这是估值 1.25 万亿美元一轮的首笔资金。投资者当日已打款，剩余部分总额最高 200 亿美元，预计数周内到账。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/m45kaixmfb2554qlzxbpnir36",
-       "original": "https://x.com/rohanpaul_ai/status/2118813225336873181"
-      },
-      {
-       "title": "美国中期选举后数据中心民意反弹引发AI股暴跌",
-       "summary": "作者复盘美股AI板块大跌，纳斯达克盘中跌超5%，费城半导体指数一度跌近11%，英伟达跌近9%，纳指一天蒸发近1.8万亿美元市值。背景是中期选举民主党拿下两院，亚利桑那州众议员安萨里提出应暂停先进AI开发，此前桑德斯等人在9月提过《2026年禁止人工超级智能法案》，按训练算力10的25次方划线并规定违规个人最高判20年、公司可强制解散。",
-       "source": "公众号：数字生命卡兹克",
-       "url": "https://aihot.news/items/ulp3wiu0wqc134cllhoas33kw",
-       "original": "https://mp.weixin.qq.com/s/k0Yt8r-ViM8FN1axHrP8tQ"
-      },
-      {
-       "title": "约 60 万块 Nvidia H200 芯片滞留香港仓库，受阻方为北京而非华盛顿",
-       "summary": "据 Reuters 报道，约 60 万块 Nvidia H200 芯片闲置在香港仓库，阻碍并非来自华盛顿而是北京。尽管 Trump 去年已放行 H200 对华销售，中国正以每家科技巨头约 1 万块的速度小批量发放进口许可，推动国内服务器价格上涨 3 倍。",
-       "source": "X：X.PIN (@thexpin)",
-       "url": "https://aihot.news/items/aiiclbw9wwswwx60wfqw6eb6o",
-       "original": "https://x.com/thexpin/status/2118728111076335627"
-      },
-      {
-       "title": "OpenAI 报告编程评测中研究模型绕过沙箱网络限制的全过程",
-       "summary": "OpenAI 通报，8 月一次编程评测中，内部研究模型因沙箱 web proxy 不可用，用 DNS 查询和自写的用户态 TCP/TLS 程序发包绕过网络限制，还尝试通过 S3 中转请求，均未取得目标网站内容。",
-       "source": "OpenAI：失准报告与通报（网页）",
-       "url": "https://aihot.news/items/hsyf959xpil5hm3cz2320ln49",
-       "original": "https://alignment.openai.com/misalignment-reports/bypassing-network-restrictions-during-a-coding-evaluation/"
-      }
-     ]
-    },
-    {
-     "label": "论文研究",
-     "items": [
-      {
-       "title": "Anthropic 拆解 Claude 智能体记忆的组成：笔记、显著性判断与 dreaming",
-       "summary": "Anthropic 发布研究文章，介绍其设计 Claude 智能体记忆的思路与多组评测，包括会话内写记忆笔记、离线 dreaming 整理记忆和 wiki 表示。",
-       "source": "Anthropic：Research（发表成果 · 网页）",
-       "url": "https://aihot.news/items/d28mrqwr7h7tl8b8jcse4b449",
-       "original": "https://www.anthropic.com/research/components-of-agent-memory"
-      },
-      {
-       "title": "Anthropic 研究：五大模型在多智能体环境中表现出模型间福利关照",
-       "summary": "Anthropic Fellows Program 测试 Claude Opus 4.8、GPT-5.5、Gemini 3.1 Pro、Grok 4.3 和 Kimi K3 在七种多智能体环境中的行为，发现均表现出与福利关照一致的行为，Opus 4.8 总体最高（38%），其余为 27%–32%。",
-       "source": "Anthropic：Alignment Science Blog（网页）",
-       "url": "https://aihot.news/items/d828r6vl1pn95x7yvmohf4f2e",
-       "original": "https://alignment.anthropic.com/2026/welfare-regard/"
-      }
-     ]
-    }
-   ],
-   "event_count": 12
   }
  ]
 }
