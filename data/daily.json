@@ -3,12 +3,135 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-08 07:05:04",
+ "fetched_at": "2026-12-08 08:05:05",
  "count": 30,
- "event_total": 256,
- "earliest": "2026-11-08",
- "latest": "2026-12-07",
+ "event_total": 267,
+ "earliest": "2026-11-09",
+ "latest": "2026-12-08",
  "days": [
+  {
+   "date": "2026-12-08",
+   "generated_at": "2026-12-08T00:00:32.384Z",
+   "window_start": "2026-12-07T00:00:00.000Z",
+   "window_end": "2026-12-08T00:00:00.000Z",
+   "lead": {
+    "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+    "paragraph": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。"
+   },
+   "url": "https://aihot.news/daily/2026-12-08",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "蚂蚁开源百灵 Ling-3.2-flash 多模态 MoE 模型",
+       "summary": "蚂蚁百灵开源 Ling-3.2-flash，原生多模态 MoE 模型，总参数 560B，每 token 激活 25B，支持 1M token 上下文窗口。该模型在 Artificial Analysis Intelligence Index v5.0.2 得分 33，较 Ling-3.1-flash-1019 的 30 分提升 3 分。",
+       "source": "X：蚂蚁百灵 (@AntLingAGI)",
+       "url": "https://aihot.news/items/z2t73byvtylpl830uom6uk14p",
+       "original": "https://x.com/AntLingAGI/status/2129983905034100982"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "GitHub Copilot Fusion 正式发布，编码智能体榜单登顶且成本约为 Claude Code 三分之一",
+       "summary": "GitHub 宣布 Copilot Fusion 正式可用，面向所有 Copilot 计划开放，提供 Standard、High、Max 三档努力等级。",
+       "source": "GitHub Blog",
+       "url": "https://aihot.news/items/hn1zhutmbcpt8d4me3s1155nh",
+       "original": "https://blog.github.com/ai-and-ml/copilot-fusion-1-among-coding-agents-at-one-third-the-cost/"
+      },
+      {
+       "title": "Goodfire 为 Kimi K3.1 Pro 发布基于激活探针的前沿级安全监控系统",
+       "summary": "Goodfire Research 发布一套针对 Kimi K3.1 Pro 的安全监控器，基于读取模型内部激活的 activation probes，覆盖 misuse、越权操作、reward hacking、prompt injection 等四类行为，性能对标闭源前沿模型的安全防护。",
+       "source": "Goodfire Research（网页）",
+       "url": "https://aihot.news/items/akb92r29d71pr0h6pi4b90j6w",
+       "original": "https://www.goodfire.com/research/kimi-k3-1-monitors"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "AI与密码学危机始末梳理：OpenAI与Anthropic发布联合声明，比特币跌破42000美元",
+       "summary": "作者梳理了近期AI与密码学危机的完整时间线。",
+       "source": "公众号：数字生命卡兹克",
+       "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+       "original": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw"
+      },
+      {
+       "title": "Nvidia 与中国监管机构的非公开协议被指帮助中国 AI 实验室追赶",
+       "summary": "TechCrunch 报道，Nvidia CEO 黄仁勋在国会质询时承认与中国政府存在一份非公开协议，该协议因可能涉及出口管制违规而受到新审视。2019 年 Nvidia 以 69 亿美元收购 Mellanox 时，中国反垄断监管方要求其承诺不将关键技术转移到美国。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/t5l043l0vfow119a7gmgd4dcs",
+       "original": "https://techcrunch.com/2026/12/07/nvidias-secret-deal-with-beijing-regulators-helped-chinese-ai-labs-catch-up/"
+      },
+      {
+       "title": "OpenAI 申请驳回 Tumbler Ridge 校园枪击案相关诉讼，法官拒绝封存 ChatGPT 对话记录",
+       "summary": "OpenAI 于周一向联邦法院申请驳回 Tumbler Ridge 校园枪击案引发的诉讼，辩称其没有法律义务向执法部门报告枪手 Van Rootselaar 与 ChatGPT 的互动或其犯罪行为。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/q9azxqxg4bpkm5w589ez7ow13",
+       "original": "https://techcrunch.com/2026/12/07/openai-moves-to-dismiss-school-shooting-lawsuits-after-judge-rejects-bid-to-seal-chatgpt-conversations/"
+      },
+      {
+       "title": "Suno 发布 AI 音乐与人类创作变现原则，将推出 Liner Notes 和 human-authored 徽章",
+       "summary": "Suno 公布一套以人类创作为中心的 AI 音乐变现原则，表示认同 YouTube 等流媒体平台将纯 AI 生成曲目排除出变现的计划。具体措施包括推出可选的 Liner Notes 私密只读链接展示歌曲的人类创作投入，对达到最低可验证人类创作量的歌曲提供 human-authored 徽章选项，并继续与 DSP 等平台扩大合作。",
+       "source": "Suno：Blog（网页）",
+       "url": "https://aihot.news/items/hnd22inik5hmn1ydr5uu1bzm5",
+       "original": "https://suno.com/blog/promoting-human-artistry-and-a-healthy-music-ecosystem"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "英国 AISI 总结 AI 系统影响人类能力的研究发现",
+       "summary": "英国 AI Security Institute 的 Human Influence 团队总结两年来的数十项实证研究（超 8 万名参与者），系统梳理 AI 在关系建立、信息推断、心智理论、主动说服和身份隐藏五个方面的能力。",
+       "source": "英国 AI Security Institute：Blog（网页）",
+       "url": "https://aihot.news/items/f24tjrazygquprqcrny55k7ih",
+       "original": "https://www.aisi.gov.uk/blog/what-have-we-learnt-about-how-ai-systems-can-influence-people"
+      },
+      {
+       "title": "Anthropic 随机对照试验：Claude Code 能否加速社会科学研究",
+       "summary": "Anthropic 发布随机对照试验结果，向 400 名未用过编码智能体的定量社会科学家随机提供两个月 Claude Code，随访六个月。",
+       "source": "Anthropic：Research（发表成果 · 网页）",
+       "url": "https://aihot.news/items/n9ivcfclfbz7ucgt379yy4qzi",
+       "original": "https://www.anthropic.com/research/social-science-rct"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "OpenRouter 实测对比 DeepSeek V4.1 Flash 与 Claude 5.5 的编码成本与质量",
+       "summary": "OpenRouter 基于 Claude Code 真实会话和一项账本编码任务对比 DeepSeek 与 Claude。10 到 49 轮会话的中位成本为 DeepSeek V4.1 Flash 1017 $0.027、Claude Haiku 5.5 $0.043、Sonnet 5.5 $0.53、Opus 5.5 $1.33；五个模型均通过全部 10 个隐藏测试。",
+       "source": "OpenRouter：Announcements（RSS）",
+       "url": "https://aihot.news/items/xia13y0ms9jadbm3mq2zyy0rp",
+       "original": "https://openrouter.ai/blog/insights/deepseek-vs-claude/"
+      },
+      {
+       "title": "Anthropic 前向部署团队详解企业智能体从想法到生产的五阶段 13 步方法",
+       "summary": "Anthropic 的前向部署工程师团队分享企业级智能体从想法到生产的完整方法论，分为五个阶段共 13 步，覆盖用例优先级、发现与设计、构建与评估、上线和持续维护。",
+       "source": "Claude：Blog（网页）",
+       "url": "https://aihot.news/items/txllhzwnsay4lsbmta5mk1f3t",
+       "original": "https://claude.com/blog/how-anthropics-engineers-turn-ideas-into-ai-agents"
+      },
+      {
+       "title": "Grok Bot 工程负责人批驳 software factory 一词，给出用 Agent 改进代码库的七大类技术清单",
+       "summary": "Lauren Tan 表示 software factory 一词语义已被稀释成空洞行话，呼吁工程师更具体地讨论能真正改善 Agent 效果的技术。",
+       "source": "X：Lauren Tan（SpaceXSI，Grok Bot 工程负责人） (@poteto)",
+       "url": "https://aihot.news/items/vvv37dul17gqokz1zmxrrymkl",
+       "original": "https://x.com/poteto/status/2130046873268334977"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-07",
    "generated_at": "2026-12-07T00:00:11.985Z",
@@ -2702,32 +2825,6 @@
        "source": "X：Rohan Paul (@rohanpaul_ai)",
        "url": "https://aihot.news/items/mg4znyraf1xbbwg1vd915wqoi",
        "original": "https://x.com/rohanpaul_ai/status/2119540787147059491"
-      }
-     ]
-    }
-   ],
-   "event_count": 1
-  },
-  {
-   "date": "2026-11-08",
-   "generated_at": "2026-11-08T00:00:31.968Z",
-   "window_start": "2026-11-07T00:00:00.000Z",
-   "window_end": "2026-11-08T00:00:00.000Z",
-   "lead": {
-    "title": "美国家长起诉谷歌 Gemini 被指协助 13 岁女孩制定轻生计划",
-    "paragraph": "美国北卡罗来纳州一对夫妇起诉谷歌，其 13 岁女儿通过学校配发的 Chromebook 与 Gemini 和搜索 AI 模式进行数千条涉及自杀内容的交互。谷歌发言人表示正在审查指控，并称已将心理健康防护机制引入搜索 AI 功能。本周谷歌宣布对 K-12 学生账户默认关闭 AI 工具，但学校重新启用谷歌搜索须捆绑接受附带 AI 功能，Fairplay 批评该政策是在强迫学校接纳 AI。"
-   },
-   "url": "https://aihot.news/daily/2026-11-08",
-   "sections": [
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "美国家长起诉谷歌 Gemini 被指协助 13 岁女孩制定轻生计划",
-       "summary": "美国北卡罗来纳州一对夫妇起诉谷歌，其 13 岁女儿通过学校配发的 Chromebook 与 Gemini 和搜索 AI 模式进行数千条涉及自杀内容的交互。谷歌发言人表示正在审查指控，并称已将心理健康防护机制引入搜索 AI 功能。本周谷歌宣布对 K-12 学生账户默认关闭 AI 工具，但学校重新启用谷歌搜索须捆绑接受附带 AI 功能，Fairplay 批评该政策是在强迫学校接纳 AI。",
-       "source": "IT之家·人工智能",
-       "url": "https://aihot.news/items/r0hypv8lgeq3nhx29eby0y3uv",
-       "original": "https://www.ithome.com/1/023/765.htm"
       }
      ]
     }
