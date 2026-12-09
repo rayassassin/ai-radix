@@ -3,12 +3,130 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-09 07:05:04",
+ "fetched_at": "2026-12-09 08:05:05",
  "count": 30,
- "event_total": 267,
- "earliest": "2026-11-09",
- "latest": "2026-12-08",
+ "event_total": 278,
+ "earliest": "2026-11-10",
+ "latest": "2026-12-09",
  "days": [
+  {
+   "date": "2026-12-09",
+   "generated_at": "2026-12-09T00:00:18.580Z",
+   "window_start": "2026-12-08T00:00:00.000Z",
+   "window_end": "2026-12-09T00:00:00.000Z",
+   "lead": {
+    "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+    "paragraph": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。"
+   },
+   "url": "https://aihot.news/daily/2026-12-09",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑与分层控制",
+       "summary": "Google DeepMind 发布图像模型 Nano Banana 3，主打精确编辑：可通过点击或提示词隔离单个物体编辑，把平面图拆成背景、物体、文字等图层，并支持透明背景、hex 精确取色、SVG 可编辑文本和场景自适应效果。",
+       "source": "Google DeepMind：Blog（RSS）",
+       "url": "https://aihot.news/items/ird94foverpioc7i9ypcc8lop",
+       "original": "https://deepmind.google/blog/nano-banana-3-brings-precise-creative-control-to-your-images/"
+      },
+      {
+       "title": "Meta 发布 Muse Ember 1.1，能力提升且每任务成本降至约一半",
+       "summary": "Meta 发布 Muse Ember 1.1，在智能体、编码和多模态任务上较 Muse Ember 1.0 更强，每任务成本约为一半，Artificial Analysis Intelligence Index v5.0.2 得分 40.8、每任务成本 $0.077。",
+       "source": "Meta AI：Research Blog（网页）",
+       "url": "https://aihot.news/items/t4ph7ttikklrnxeku0mdrsh6q",
+       "original": "https://research.meta.ai/blog/muse-ember-1-1"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "AI与密码学危机始末：OpenAI与Anthropic联合声明确认发现底层数学弱点",
+       "summary": "卡兹克用近万字梳理近期AI与密码学危机时间线。",
+       "source": "公众号：数字生命卡兹克",
+       "url": "https://aihot.news/items/wovuxsvxusao5jzlb1zsfb4r5",
+       "original": "https://mp.weixin.qq.com/s/u0Ov3dewRsz2dicW7Ts7Dw"
+      },
+      {
+       "title": "纽约时报起诉 SpaceX 称 Grok 侵权使用其新闻内容",
+       "summary": "纽约时报在旧金山联邦法院起诉马斯克的 SpaceX，指其未经授权使用时报文章训练和运行 AI 聊天机器人 Grok。诉讼称 Grok 会逐字摘录或近似改写时报内容并分流订阅，指控属系统性侵权；时报此前已起诉 OpenAI、Microsoft、Perplexity 等 AI 公司。",
+       "source": "The Verge：AI（RSS）",
+       "url": "https://aihot.news/items/vt5jfvqcrsnuf3kgqdgewilx7",
+       "original": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright"
+      },
+      {
+       "title": "Anthropic 禁止用 Claude 研究主流加密算法漏洞",
+       "summary": "Anthropic 于周二宣布禁止用 Claude 研究广泛使用的加密标准漏洞，新护栏在 Mythos 5.2、Opus 5.5 和 Fable 5.2 上生效，并对所有用户包括 Cyber Verification Program 成员执行。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/mdnbpchto936h3xvw6ocp92r1",
+       "original": "https://techcrunch.com/2026/12/08/anthropic-bans-use-of-claude-to-research-vulnerabilities-in-widely-used-encryption/"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "研究者用 Claude 在公开望远镜档案中发现新的矮行星候选体",
+       "summary": "作者向 Claude Fable 5.2 提出寻找 Planet 9 的提示词，不到五小时，Claude 自行编写 shift and stack 软件并在 TESS 公开档案中发现一个明亮的新矮行星候选体，估计直径 700–900 公里，约为冥王星的三分之一，排名已知矮行星及候选体第 20 位左右。",
+       "source": "Anthropic：Research（发表成果 · 网页）",
+       "url": "https://aihot.news/items/lnyv9zrzkr45ruc04y4c8043i",
+       "original": "https://www.anthropic.com/research/new-dwarf-planet-hidden-in-public-data"
+      },
+      {
+       "title": "Anthropic 数学家称借助 Claude 攻克 41 年未解的 abc 猜想",
+       "summary": "引用数学家 @__alpoge__ 的帖子：其与一位暂匿名的同事在 grh 证明数日后，大量借助 Claude 得到 abc 猜想（数域上、一致、一阶最优、Szpiro 等）等多项结果，还包括有效 Roth、有效 Mordell、Vojta、全混合 Shimura 簇的有效 Zilber-Pink 等清单。关键是找到了正确的定义；正文指出 abc 猜想由 Joseph Oesterlé 和 David Masser 于 1985 年提出，41 年未解，位于数论中心。作者称已放出仅含陈述的 alpo.ge/statements_only.tar.gz，正式材料即将发布，并坦言部分成果 Scholze 及合作者可能早已先做到。",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "url": "https://aihot.news/items/vyidfimzzdlvaggg5j3inpio8",
+       "original": "https://x.com/rohanpaul_ai/status/2130142830475788675"
+      },
+      {
+       "title": "World Labs 发布 Atlas 技术报告：用自回归视角合成统一 3D 重建与生成",
+       "summary": "World Labs 发布 Atlas 技术报告，Atlas 是一个 14B 参数的自回归扩散模型，通过视角合成统一 3D 重建与生成，逐帧生成并以所有先前帧为条件，原生上下文为 128 帧、1280×720。",
+       "source": "World Labs 官方博客",
+       "url": "https://aihot.news/items/za17kiaftocbs0wl194xy35pd",
+       "original": "https://worldlabs.ai/blog/atlas-paper"
+      },
+      {
+       "title": "AISI 评测：Kimi K3.1 Pro 攻防能力接近 Claude Mythos 5",
+       "summary": "英国 AI Security Institute 在三个新增网络靶场评测开源权重模型 Kimi K3.1 Pro，发现其表现与 2026 年 6 月发布的闭源模型 Claude Mythos 5 相当。",
+       "source": "英国 AI Security Institute：Blog（网页）",
+       "url": "https://aihot.news/items/cnke140kohg990jnaiicqriyo",
+       "original": "https://www.aisi.gov.uk/blog/kimi-k3-1-pro-performs-comparably-to-claude-mythos-5-on-our-new-cyber-ranges"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "Mustafa Suleyman 呼吁政府以法律界定 AI 发展的安全前沿",
+       "summary": "Microsoft AI 的 Mustafa Suleyman 发文称 2027 年政府需在法律中界定 AI 发展的安全前沿，仅靠行业自律不够。",
+       "source": "Microsoft AI：官方博客（RSS）",
+       "url": "https://aihot.news/items/a5tj9xg0iw7j3or9y56gx2xv4",
+       "original": "https://microsoft.ai/news/governments-must-now-define-the-safe-frontier-of-ai-development/"
+      },
+      {
+       "title": "Anthropic 分享 PR 每 45 天翻倍后如何让代码审查跟上",
+       "summary": "Anthropic 工程师 Mohamed Hegazy 介绍其合并 PR 数量 23 周增长超过 12 倍（周合并量从 3,099 升至 38,876）、Claude Code 和 Claude 应用 PR 约每 45 天翻倍后，代码审查体系如何跟上。",
+       "source": "Anthropic：Claude.dev 开发者博客（RSS）",
+       "url": "https://aihot.news/items/mubutyih473hx06juaj7ii87n",
+       "original": "https://claude.dev/blog/our-prs-doubled-every-45-days/"
+      },
+      {
+       "title": "Anthropic 解析 Claude agent harness 反模式并发布 harness-audit 与 prompt-audit 审计命令",
+       "summary": "Anthropic 开发者博客总结了几类拖累新版 Claude 的 harness 反模式，包括验证仪式、冗余评审、推理脚手架、固定流程、狭窄工具、强制子智能体分工和过小 token 预算等，并在 support-desk 基准上量化其代价，如逐次工具调用评审使单票成本升约 89%，强制委派专家升约 55%。",
+       "source": "Anthropic：Claude.dev 开发者博客（RSS）",
+       "url": "https://aihot.news/items/s8gkkfb024qfp3chqtkcgly37",
+       "original": "https://claude.dev/blog/unhobbling-agent-harnesses/"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-08",
    "generated_at": "2026-12-08T00:00:32.384Z",
@@ -2804,32 +2922,6 @@
     }
    ],
    "event_count": 12
-  },
-  {
-   "date": "2026-11-09",
-   "generated_at": "2026-11-09T00:00:22.503Z",
-   "window_start": "2026-11-08T00:00:00.000Z",
-   "window_end": "2026-11-09T00:00:00.000Z",
-   "lead": {
-    "title": "NVIDIA 董事会宣布就 CEO 黄仁勋遭外国情报行动瞄准一事启动独立调查",
-    "paragraph": "NVIDIA 董事会于 11 月 8 日发布声明，就近期有关创始人兼 CEO 黄仁勋成为外国情报行动目标的报道启动独立调查。调查由独立董事组成的委员会在外部独立律师协助下监督，黄仁勋全力配合。董事会表示没有理由认为国家安全或 NVIDIA 机密已受损，但调查将审视所有可用信息，并表示对黄仁勋及其领导团队有信心。"
-   },
-   "url": "https://aihot.news/daily/2026-11-09",
-   "sections": [
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "NVIDIA 董事会宣布就 CEO 黄仁勋遭外国情报行动瞄准一事启动独立调查",
-       "summary": "NVIDIA 董事会于 11 月 8 日发布声明，就近期有关创始人兼 CEO 黄仁勋成为外国情报行动目标的报道启动独立调查。调查由独立董事组成的委员会在外部独立律师协助下监督，黄仁勋全力配合。董事会表示没有理由认为国家安全或 NVIDIA 机密已受损，但调查将审视所有可用信息，并表示对黄仁勋及其领导团队有信心。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/mg4znyraf1xbbwg1vd915wqoi",
-       "original": "https://x.com/rohanpaul_ai/status/2119540787147059491"
-      }
-     ]
-    }
-   ],
-   "event_count": 1
   }
  ]
 }
