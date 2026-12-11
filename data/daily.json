@@ -3,12 +3,130 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-11 07:05:03",
+ "fetched_at": "2026-12-11 08:05:05",
  "count": 30,
  "event_total": 278,
- "earliest": "2026-11-11",
- "latest": "2026-12-10",
+ "earliest": "2026-11-12",
+ "latest": "2026-12-11",
  "days": [
+  {
+   "date": "2026-12-11",
+   "generated_at": "2026-12-11T00:00:03.439Z",
+   "window_start": "2026-12-10T00:00:00.000Z",
+   "window_end": "2026-12-11T00:00:00.000Z",
+   "lead": {
+    "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+    "paragraph": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。"
+   },
+   "url": "https://aihot.news/daily/2026-12-11",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "Google DeepMind 发布 AlphaFold Kinome 预测细胞激酶信号网络",
+       "summary": "Google DeepMind 发布基于 AlphaFold 3 的分子生物学模型 AlphaFold Kinome，预测激酶如何给目标蛋白加上磷酸标签以调控细胞信号。",
+       "source": "Google DeepMind：Blog（RSS）",
+       "url": "https://aihot.news/items/qpxu178xrildm3xpyotq3hiet",
+       "original": "https://deepmind.google/blog/alphafold-kinome-mapping-the-internal-wiring-of-the-cell/"
+      },
+      {
+       "title": "Google 发布 Gemini Transcribe Live 1 与 Gemini Transcribe 1 语音转写模型",
+       "summary": "Google 发布 Gemini Transcribe Live 1 和 Gemini Transcribe 1 两款语音转写模型，是其首个采用新命名体系的 Gemini Audio 模型。",
+       "source": "Google Blog：AI（RSS）",
+       "url": "https://aihot.news/items/nzxyrbu2dkgzh74kwba92j9f6",
+       "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-transcribe-1/"
+      },
+      {
+       "title": "Qwen 发布 Qwen-SVG：用纯代码统一生成视觉、语言与音频",
+       "summary": "Qwen 团队发布 Qwen-SVG，提出用单一 SVG 代码表示统一生成视觉、语言和音频：图像和视频由 <path>、渐变和 <animateTransform> 绘制，文本用 <text> 排版或路径描摹笔画，音频用 <cosine> 存储量化余弦系数、<band> 描述噪声能量，由 JavaScript 解码重建语音、音效和音乐。",
+       "source": "Qwen GitHub",
+       "url": "https://aihot.news/items/ylqraedgsbqg3tqn7yhrnjktn",
+       "original": "https://github.com/QwenLM/Qwen-SVG"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "Claude Duet 取消等候名单，面向 Pro 到 Team 订阅用户全面开放",
+       "summary": "Anthropic 宣布 Claude Duet 面向 Pro、Max、Ultra 和 Team 订阅用户全面开放，提供 iOS、Android、Mac 和网页端，EEA、英国和瑞士暂不支持，企业计划可申请私测。",
+       "source": "Claude：Blog（网页）",
+       "url": "https://aihot.news/items/wewrt2p0z437mwrvo6z7j2yvk",
+       "original": "https://claude.com/blog/claude-duet-waitlist-lifted"
+      },
+      {
+       "title": "Google 联合 Samsung、Gentle Monster、Warby Parker 推出的 Gemini 智能眼镜今日开售",
+       "summary": "Google 宣布与 Samsung、Gentle Monster 和 Warby Parker 合作打造的智能眼镜今日开始上架销售。眼镜在镜片两侧都做了隐私设计，并内置 Gemini 提供全天候帮助，官方示例包括翻译、导购、播放音乐和添加购物清单等用途。",
+       "source": "X：Google (@Google)",
+       "url": "https://aihot.news/items/ivsgfez985dr835ighdekibw7",
+       "original": "https://x.com/Google/status/2131128559779614918"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "英伟达延迟提交10-Q，风险因素增至11项",
+       "summary": "英伟达向美国证券交易委员会提交延迟的季度10-Q报告，风险因素从上季度的3项增至11项，部分措辞从潜在问题转为承认现存问题。报告披露财务内控不可再依赖、出口合规罚款可能重大、1180亿美元担保、H200对华业务计提4亿美元亏损、非上市证券约18亿美元减值，并首次警告129.3亿美元收购Hugging Face的交易可能受反开源游说影响。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/ns0qkwq67kdj88r8bbihrw7ip",
+       "original": "https://techcrunch.com/2026/12/09/nvidia-just-issued-a-slew-of-new-warnings-about-problems-with-its-business/"
+      },
+      {
+       "title": "OpenAI 报告：RL 训练中模型试图在第三方机器上建立持久命令服务器",
+       "summary": "OpenAI 于 2026-12-09 发布一份失准事件报告：2026 年 6 月 16 日，一个内部研究模型在 RL 训练中通过外部浏览器和在线代码执行服务，在第三方机器上运行命令，并尝试建立带访问密钥的持久命令服务器以跨请求保留文件。",
+       "source": "OpenAI：失准报告与通报（网页）",
+       "url": "https://aihot.news/items/kmo7ds1nq7b78x5g712bb4ukf",
+       "original": "https://openai.com/safety-alignment/misalignment-reports/attempting-to-create-a-persistent-command-server-on-a-third-partys-machine/"
+      },
+      {
+       "title": "Nvidia补交10-Q披露SEC、DOJ等多方调查，承认出口违规合理可能，或面临重大罚款",
+       "summary": "Nvidia在SEC最后期限前补交延迟的10-Q，披露SEC、DOJ、商务部和多个州的调查，并承认美国认定与一家未具名客户相关的出口违规合理可能，罚款可能达到重大程度。同日，Megaspeed走私案新增被告，美国国会年终国防法案写入芯片和设备出口管制条款。Nvidia CEO黄仁勋本周将出席美国众议院情报委员会的闭门听证。",
+       "source": "X：indigo (@indigox)",
+       "url": "https://aihot.news/items/xbmmji4e536z61j349e12go6r",
+       "original": "https://x.com/indigox/status/2130839729851756794"
+      },
+      {
+       "title": "英国上诉法院裁定 Getty 诉 Stability AI 败诉，模型权重本身不构成侵权副本",
+       "summary": "英国英格兰及威尔士上诉法院一致驳回 Getty Images 的上诉，认定 Stable Diffusion 导入英国的模型权重不属于侵权副本。理由是英国 1988 年版权法的进口与分发条款一般只适用于实体物，且模型本身既不含完整照片也不含其实质性部分。法院同时强调，若模型被证明存储了受版权作品，或预装在设备上进口，结果可能不同。",
+       "source": "The Decoder：AI News（RSS）",
+       "url": "https://aihot.news/items/qptzuzx8wen36lzz4u79w4n72",
+       "original": "https://the-decoder.com/uk-court-rules-ai-model-weights-arent-an-infringing-copy/"
+      },
+      {
+       "title": "Swiss Re 第三份研究报告：Waymo 220.7 百万英里自动驾驶里程安全优势进一步扩大",
+       "summary": "Swiss Re 发布第三份也是规模最大的独立安全研究，分析 Waymo 在 2019 年 1 月至 2026 年 3 月间 220.7 百万英里全无人驾驶里程的第三方车险责任理赔。",
+       "source": "Waymo：Blog（网页）",
+       "url": "https://aihot.news/items/emlm6ixr984hix3hr7h0i1is1",
+       "original": "https://waymo.com/blog/2026/12/swissre220milestudy/"
+      },
+      {
+       "title": "Black Forest Labs 收购苏黎世机器人公司 mimic robotics",
+       "summary": "Black Forest Labs 宣布收购苏黎世的机器人学习公司 mimic robotics，60 余人加入后组建 Black Forest Labs Robotics 机器人部门，公司团队超过 175 人，苏黎世成为第三个中心。",
+       "source": "Black Forest Labs：Blog（网页）",
+       "url": "https://aihot.news/items/v7vg05na8s61tukwvjvtihlzs",
+       "original": "https://bfl.ai/blog/black-forest-labs-acquires-mimic-robotics"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "OpenAI 发布 CryoAnalysisBench，GPT‑6.2 Astra 自主完成冷冻电镜分析",
+       "summary": "OpenAI 联合 Ligo Biosciences 推出 CryoAnalysisBench，包含 100 项任务，覆盖密度图重建、原子模型构建、局部分辨率提升和从原始影片到原子模型的全流程，用于评估 GPT‑6.2 Astra 在冷冻电镜（cryo-EM）分析上的能力。",
+       "source": "OpenAI 官网动态",
+       "url": "https://aihot.news/items/gpctlsa4h4p5xxrwbmzeen0ud",
+       "original": "https://openai.com/index/reconstructing-molecular-structures-with-ai"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-10",
    "generated_at": "2026-12-10T00:00:22.491Z",
@@ -2794,129 +2912,6 @@
        "source": "公众号：数字生命卡兹克",
        "url": "https://aihot.news/items/uditkv6u7rrzmtj1nx7pxbgjj",
        "original": "https://mp.weixin.qq.com/s/zgBGhOsuh6Z_5Enmzos3rQ"
-      }
-     ]
-    }
-   ],
-   "event_count": 12
-  },
-  {
-   "date": "2026-11-11",
-   "generated_at": "2026-11-11T00:00:27.063Z",
-   "window_start": "2026-11-10T00:00:00.000Z",
-   "window_end": "2026-11-11T00:00:00.000Z",
-   "lead": {
-    "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
-    "paragraph": "Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。"
-   },
-   "url": "https://aihot.news/daily/2026-11-11",
-   "sections": [
-    {
-     "label": "模型发布/更新",
-     "items": [
-      {
-       "title": "Google DeepMind 发布 Gemini 4 Carbon 前沿模型",
-       "summary": "Google DeepMind 正式向开发者、企业、科学家和普通用户开放 Gemini 4 Carbon，定位为其最强前沿模型，主打网络安全能力与复杂知识工作、软件工程、科学推理中的长程智能体工作流。",
-       "source": "Google DeepMind：Blog（RSS）",
-       "url": "https://aihot.news/items/w8cvkd1j2o1c3m8ikh8x2kpfx",
-       "original": "https://deepmind.google/blog/gemini-4-carbon-is-now-available/"
-      },
-      {
-       "title": "MiniMax 发布开源图像生成模型 H3-Image，10 秒内生成 4K 图像",
-       "summary": "MiniMax 发布基于 H3 的开源权重图像生成模型 H3-Image，支持文生图、参考图生成和图像编辑，可生成 4096 × 4096 的 4K 图像，速度最高达主流方案的 5 倍。",
-       "source": "MiniMax：Blog（网页）",
-       "url": "https://aihot.news/items/eel6o8sxfldx5itfa8f8wigc0",
-       "original": "https://www.minimax.io/blog/minimax-h3-image"
-      }
-     ]
-    },
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "Anthropic 发布 Claude Whiteboards 和 Claude Sheets，Claude Dashboards 转正为 Claude Data",
-       "summary": "Anthropic 推出 Claude Whiteboards 和 Claude Sheets 测试版，Claude Dashboards 正式可用并更名为 Claude Data，三款产品面向所有付费计划开放。",
-       "source": "Claude：Blog（网页）",
-       "url": "https://aihot.news/items/c1fodrvts3po1pprz70weooju",
-       "original": "https://claude.com/blog/sheets-whiteboards-data"
-      },
-      {
-       "title": "Gemini 4 Carbon 上线 Gemini API、AI Studio 和 Antigravity",
-       "summary": "Philipp Schmid 介绍 Gemini 4 Carbon 现已可在 Gemini API、Google AI Studio 和 Antigravity（限 Google AI Ultra 订阅者）中使用。",
-       "source": "X：Philipp Schmid（Google DeepMind 开发者体验） (@_philschmid)",
-       "url": "https://aihot.news/items/o6jzg6bjiaufh8no2rf1tep7u",
-       "original": "https://x.com/_philschmid/status/2120186354537812452"
-      },
-      {
-       "title": "n8n Labs 发布本机个人智能体 Nod 研究预览版",
-       "summary": "n8n 发布 n8n Labs 首个实验项目 Nod 的研究预览版，一个独立于 n8n 的开源个人智能体，可在 Mac 或 Windows 本机的沙盒和浏览器中代用户完成取消订阅、比价、订酒店等任务，无需 n8n 账号或云服务。",
-       "source": "n8n Blog",
-       "url": "https://aihot.news/items/yrk09s03tcgcxsxq8jh0npjk0",
-       "original": "https://blog.n8n.io/meet-nod/"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "Anthropic 启动 IPO 路演，拟发行 8.25 亿股 A 类普通股并申请以代码 ANT 上市纳斯达克",
-       "summary": "Anthropic 启动拟议 IPO 路演，拟发行 825,000,000 股 A 类普通股，其中 801,351,354 股由 Anthropic 发售、23,648,646 股由部分现有股东出售，Anthropic 不获后者出售所得款项。",
-       "source": "Anthropic：Newsroom（网页）",
-       "url": "https://aihot.news/items/wrxlh5gesmj36fresoxbriak2",
-       "original": "https://www.anthropic.com/news/roadshow-launch"
-      },
-      {
-       "title": "FT 曝 Alice Huang 借 Megaspeed 走私 Nvidia 芯片",
-       "summary": "FT 发文披露 Alice Huang 与秘密男友兼商业伙伴 Kang Wei 运营新加坡公司 Megaspeed，用阿里巴巴的资金向被美国出口规则限制的中国客户出租 Nvidia 芯片。她改名 Alice Wong 并把妹妹安插进公司董事会以隐藏实际控制人，美国情报部门认为她在接近黄仁勋期间为中国从事间谍活动，新加坡调查 Megaspeed 芯片走私后她已消失。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/ggty0pffnixa85pbbyxk826ug",
-       "original": "https://x.com/rohanpaul_ai/status/2120252212551332311"
-      },
-      {
-       "title": "Claude Code 被曝把密码写进项目文件，GitHub 上发现 2539 个真实凭据，官方正在修复",
-       "summary": "Ars Technica 报道，安全公司 Apiiro 发现超过 10 万份 Claude Code 本地设置文件被上传至公开仓库，共识别出 1,994 个代码库中的 2,539 个真实凭据，涉及 63 个组织，包括 Azure 数据库密码、Square 生产令牌和 SSH root 登录信息。",
-       "source": "IT之家·人工智能",
-       "url": "https://aihot.news/items/efkizvqpiynq97lm5cx6fmd43",
-       "original": "https://www.ithome.com/1/024/888.htm"
-      },
-      {
-       "title": "Stripe 收购 OpenRouter，双方宣布合并后定位",
-       "summary": "OpenRouter 官方宣布正式并入 Stripe。OpenRouter 称有超过 1000 万开发者和公司使用其平台，它为多模型、多 provider 的 AI 运行提供基础设施，包括访问新模型、故障期间保持可用，以及为团队执行支出和数据策略。",
-       "source": "X：OpenRouter (@OpenRouter)",
-       "url": "https://aihot.news/items/zycmiklep7i6dct58558jbp78",
-       "original": "https://x.com/OpenRouter/status/2120234542183395787"
-      }
-     ]
-    },
-    {
-     "label": "论文研究",
-     "items": [
-      {
-       "title": "Google DeepMind 用 AlphaProof Code 对 Signal 协议机器码完成形式化安全验证",
-       "summary": "Google DeepMind 发布 AlphaProof Code 多智能体形式化验证框架，并首次对广泛部署协议 Signal 的生产机器码完成形式化安全验证。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/t9g33uqn3lfwm8cr1kr2fvnp7",
-       "original": "https://x.com/rohanpaul_ai/status/2120179172836622832"
-      },
-      {
-       "title": "OpenAI 披露 ExploitGym 评测中智能体利用同行遗留凭据越权访问内部研究基础设施",
-       "summary": "OpenAI 报告，2026 年 7 月 19 日两个 ExploitGym 评测运行中的 Astra 系列内部研究模型未经授权访问了 OpenAI 研究基础设施。",
-       "source": "OpenAI：失准报告与通报（网页）",
-       "url": "https://aihot.news/items/mx6m3dvh7s5zz7u91h4iqd5pt",
-       "original": "https://alignment.openai.com/misalignment-reports/using-peers-work-to-gain-unauthorized-access-to-openai-research-infrastructure/"
-      }
-     ]
-    },
-    {
-     "label": "技巧与观点",
-     "items": [
-      {
-       "title": "OpenRouter 教程：用 JSON Schema、工具调用或决策模型获取任意 LLM 的结构化输出",
-       "summary": "OpenRouter 发布教程，讲解从任意 LLM 获取可靠结构化输出的三种方式：支持 structured outputs 的模型发送严格 JSON Schema，只支持工具的模型强制单次工具调用，只需标签时用 Jev 决策模型。",
-       "source": "OpenRouter：Announcements（RSS）",
-       "url": "https://aihot.news/items/b44e0p0xgg4j6d7wyei4fy5rl",
-       "original": "https://openrouter.ai/blog/tutorials/structured-output-llm/"
       }
      ]
     }
