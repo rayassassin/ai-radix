@@ -3,12 +3,135 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-12 10:05:04",
+ "fetched_at": "2026-12-12 11:05:06",
  "count": 30,
  "event_total": 278,
- "earliest": "2026-11-12",
- "latest": "2026-12-11",
+ "earliest": "2026-11-13",
+ "latest": "2026-12-12",
  "days": [
+  {
+   "date": "2026-12-12",
+   "generated_at": "2026-12-12T02:07:50.785Z",
+   "window_start": "2026-12-11T00:00:00.000Z",
+   "window_end": "2026-12-12T00:00:00.000Z",
+   "lead": {
+    "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+    "paragraph": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。"
+   },
+   "url": "https://aihot.news/daily/2026-12-12",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra",
+       "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，面向编码、视觉设计、专业工程等工作，在 Terminal-Bench 4.1 上得分高于 Gemini 4 Neon 和 Claude Fable 5.2，且每任务成本约为 Fable 的十分之一。",
+       "source": "OpenAI 官网动态",
+       "url": "https://aihot.news/items/mz54uur4c8h4i2f5qi6j6zn5d",
+       "original": "https://openai.com/index/introducing-gpt-6-3-astra/"
+      },
+      {
+       "title": "OpenAI 开始向多档用户推送 GPT-6.3 Astra",
+       "summary": "OpenAI 宣布 GPT-6.3 Astra 今日开始在 ChatGPT Work 和 Codex 中向 Plus、Pro、Business、Enterprise 和 Edu 用户推送。API 中的 gpt-6.3-astra 是其迄今最快的前沿模型，定价与 GPT-6.2 Astra 相同。",
+       "source": "X：OpenAI (@OpenAI)",
+       "url": "https://aihot.news/items/u3g3yav6gde0byfmzgm3dek7h",
+       "original": "https://x.com/OpenAI/status/2131479599213351401"
+      },
+      {
+       "title": "OpenAI 发布旗舰模型 GPT-6.3 Astra，已在 Codex 和 API 上线",
+       "summary": "OpenAI 发布新旗舰模型 GPT-6.3 Astra，主打编码、专业工作和设计，官方称其在理解需求、遵循指令和解释工作过程上更好，并原生支持音频和视频输入。它被定位为迄今最快的前沿模型，当天起可在 Codex 和 API 中使用。",
+       "source": "X：OpenAI Developers (@OpenAIDevs)",
+       "url": "https://aihot.news/items/qyyrsr3luxlp9j6tgunrqtpph",
+       "original": "https://x.com/OpenAIDevs/status/2131467777986945381"
+      },
+      {
+       "title": "Artificial Analysis 评测 GPT-6.3 Astra：智能指数仅次于 Claude Fable 5.2，单任务成本约低 4 倍",
+       "summary": "Artificial Analysis 发布对 OpenAI GPT-6.3 Astra 的评测，其以 64 分居 Artificial Analysis Intelligence Index 第二位。",
+       "source": "Artificial Analysis 完整文章（网页）",
+       "url": "https://aihot.news/items/q2vsuwygfjp2wdqzqwnnd6iwj",
+       "original": "https://artificialanalysis.ai/articles/gpt-6-3-astra-new-number-two-intelligence"
+      },
+      {
+       "title": "GPT-6.3 Astra 上架 Arena，Agent Arena 测试与评分即将推出",
+       "summary": "Arena 宣布 OpenAI 的 GPT-6.3 Astra 已进入 Arena，用户可前往 Agent Arena 实测，分数稍后公布。Agent Arena 通过全球用户数百万个真实长程智能体任务评测模型，模型可调用网页搜索、文件系统和终端工具，排行榜用因果追踪方法按结果相对平均模型衡量表现。",
+       "source": "X：Arena (@arena)",
+       "url": "https://aihot.news/items/osf1vxi7amwf5gh5h9njgwk2p",
+       "original": "https://x.com/arena/status/2131467704590856192"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "Kimi Work 上线 30+ 办公插件与技能录制功能，连接飞书、钉钉、Notion 等办公软件",
+       "summary": "月之暗面（Kimi）宣布 Kimi Work 接入 30+ 款办公插件，覆盖飞书、钉钉、企业微信、腾讯会议、WPS 云文档、百度网盘、Notion、邮箱等，授权后可跨软件协助完成查项目进展、梳理客户邮件、准备会前材料等任务。",
+       "source": "公众号：月之暗面（Kimi）",
+       "url": "https://aihot.news/items/blao6mew5nsvwcp3u79bj1eyr",
+       "original": "https://mp.weixin.qq.com/s/pgfP5gkIJ6WELo2gz0QeDQ"
+      },
+      {
+       "title": "OpenAI 为 Codex 和 API 推出持久模式，GPT-6.3 Astra 可不间断执行任务",
+       "summary": "OpenAI 宣布在 Codex 和 API 中推出新的持久模式（persistent mode），可设定截止时间或让 GPT-6.3 Astra 不间断工作直到任务完成。官方给出的用例包括迁移大型代码库、模拟数千种用户使用应用的方式，以及承接原本需要通宵反复提示词的项目，且无需使用 /goal。",
+       "source": "X：OpenAI Developers (@OpenAIDevs)",
+       "url": "https://aihot.news/items/ijrofyu8r934qmeocy5r371aq",
+       "original": "https://x.com/OpenAIDevs/status/2131467829304320247"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "Anthropic 更新风险报告，将错对齐风险上调为低、AI 研发自动化风险上调为不确定",
+       "summary": "Anthropic 发布两份更新，修订 2026 年 8 月风险报告中的灾难性风险评估：错对齐风险从很低上调为低，自动 AI 研发（AI R&D）风险从低上调为不确定。",
+       "source": "Anthropic：Newsroom（网页）",
+       "url": "https://aihot.news/items/uuh0lgkeousf9b3i11brtczuu",
+       "original": "https://www.anthropic.com/news/risk-report-updates"
+      },
+      {
+       "title": "分析称 Anthropic 资助与政策游说指向 TRACE Act 发起议员，或冲击开源模型生态",
+       "summary": "文章分析 12 月 9 日 Gottheimer 与 Moolenaar 公布的 TRACE Act：其“受关注外国实体”定义可涵盖部分模型及其微调、蒸馏、量化等衍生版本，Hugging Face 和 GitHub 需注册用户。文章用公开献金记录和政策往来梳理 TRACE Act 与 Anthropic 的联系，并评估其对开源模型用户的实际影响。",
+       "source": "Hacker News：AI 热帖",
+       "url": "https://aihot.news/items/gkyu5n5hwe0sbm5898anbirw8",
+       "original": "https://impidev.substack.com/p/anthropic-ceo-dario-amodei-wants"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "OpenAI 发布 GPT-6.3 Astra 系统卡：评估为生化能力 High 门槛",
+       "summary": "OpenAI 发布 GPT-6.3 Astra 系统卡，评估该模型与上一代 GPT-6.2 Astra 一样达到 Preparedness Framework 中生物与化学能力的 High 门槛，但未达到 Critical 门槛。",
+       "source": "OpenAI：部署安全与系统卡（网页）",
+       "url": "https://aihot.news/items/md8lup9p1y0oy6ry04u0f4tio",
+       "original": "https://deploymentsafety.openai.com/gpt-6-3-astra"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "AMD MOAT 项目用 AI 智能体完成 127 个 CUDA 项目向 ROCm 的移植",
+       "summary": "AMD 介绍 MOAT（Migration Orchestration via Automated Translation）项目，用 Claude Code 或 Codex 等 AI 编码智能体驱动 CUDA 到 HIP 的移植，截至 2026 年 11 月 30 日已完成 127 个移植，向上游提交 119 个 PR、合并 38 个。",
+       "source": "AMD ROCm 博客",
+       "url": "https://aihot.news/items/iyvpsavu7ei1gk00zwr297h7x",
+       "original": "https://rocm.blogs.amd.com/software-tools-optimization/moat-agent-ports/README.html"
+      },
+      {
+       "title": "OpenRouter 教程：用 Gemini 4 Neon、Nano Banana 3 和 Claude Fable 5.2 协作生成落地页",
+       "summary": "OpenRouter 发布一篇教程，演示如何通过 OpenRouter MCP 和 OpenDesign MCP 让现有智能体编排三个模型生成实体产品落地页：Gemini 4 Neon 负责竞品研究和文案，Nano Banana 3 生成 RGBA 透明产品图，Claude Fable 5.2 负责设计和前端构建。",
+       "source": "OpenRouter：Announcements（RSS）",
+       "url": "https://aihot.news/items/vzn83235ldeqnp9bwwzvq7mld",
+       "original": "https://openrouter.ai/blog/tutorials/multi-model-landing-page-mcp/"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-11",
    "generated_at": "2026-12-11T00:00:03.439Z",
@@ -2789,129 +2912,6 @@
        "source": "OpenRouter：Announcements（RSS）",
        "url": "https://aihot.news/items/vq9nwgwhtm31cgoliyb7ydyde",
        "original": "https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/"
-      }
-     ]
-    }
-   ],
-   "event_count": 12
-  },
-  {
-   "date": "2026-11-12",
-   "generated_at": "2026-11-12T00:00:14.631Z",
-   "window_start": "2026-11-11T00:00:00.000Z",
-   "window_end": "2026-11-12T00:00:00.000Z",
-   "lead": {
-    "title": "Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策",
-    "paragraph": "Google 推出 Gemini Decisions API，由新模型 Gemini Decision 1 驱动，可在 150-250ms 端到端延迟内对文本、图像、音频、视频和 PDF（最多 256K tokens）一次性评估最多 1000 个是/否、多选和评分题。"
-   },
-   "url": "https://aihot.news/daily/2026-11-12",
-   "sections": [
-    {
-     "label": "模型发布/更新",
-     "items": [
-      {
-       "title": "百度发布 ERNIE 5.5 Flash Preview，权重将于 11 月 25 日前开源",
-       "summary": "百度发布 ERNIE 5.5 Flash Preview，是基于此前 Base 模型的首个后训练版本，总参数 280B、激活参数 14B，支持 1M 上下文。模型 API 已在千帆平台上线，权重将于 11 月 25 日前开源；官方展示了游戏开发、3D 建模、知识工作、视频创作等 Agent 场景成果，并称该版本为后训练中间版本，正式版仍将持续优化。",
-       "source": "百度文心 ERNIE 官方博客",
-       "url": "https://aihot.news/items/qd3f4j2hd0t98tqf28iv7pu2j",
-       "original": "https://ernie.baidu.com/zh/release/ernie-5-5-flash-preview/"
-      },
-      {
-       "title": "Runway 开源 27B 世界动作模型 Praxis-1，权重采用 Apache 2.0 许可",
-       "summary": "Runway 宣布世界动作模型 Praxis-1 以 Apache 2.0 开放权重面向所有人开放。该模型为 27B 参数 MoE 扩散 Transformer，同时预测视频与动作，在 NVIDIA RoboLab-120 榜单以 46.2% 成功率居首，超过 FLUX 3 Action（42.9%）、Cosmos3 Nano（36.8%）和 π0.5（28.0%）。",
-       "source": "Runway：News（网页）",
-       "url": "https://aihot.news/items/bx3sq4dxfqblyztkuiktiz0wv",
-       "original": "https://runwayml.com/news/company-news/praxis-1-is-now-available"
-      },
-      {
-       "title": "Google DeepMind 发布 AlphaGenome 2，预测基因变异对特定细胞类型的影响",
-       "summary": "Google DeepMind 发布下一代 DNA 序列模型 AlphaGenome 2，可预测 DNA 变异如何影响数百种人类细胞类型中的基因表达。模型改为条件式架构，训练数据超过 1.07 亿个单细胞样本、覆盖 68 种组织，在 TenK10K 数据集上识别的因果变异数量接近上一代的两倍（30% vs 16%），并能在不重新训练的情况下泛化到新的单细胞实验。",
-       "source": "Google DeepMind：Blog（RSS）",
-       "url": "https://aihot.news/items/wp91dm5fgirnzvh99js3vv6j2",
-       "original": "https://deepmind.google/blog/alphagenome-2-deciphering-how-cells-read-dna-to-better-understand-disease/"
-      }
-     ]
-    },
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "Google 发布 Gemini Decisions API 与 Gemini Decision 1 模型，专注快速多模态封闭式决策",
-       "summary": "Google 推出 Gemini Decisions API，由新模型 Gemini Decision 1 驱动，可在 150-250ms 端到端延迟内对文本、图像、音频、视频和 PDF（最多 256K tokens）一次性评估最多 1000 个是/否、多选和评分题。",
-       "source": "Google Blog：AI（RSS）",
-       "url": "https://aihot.news/items/r8hsm3m3munjwk1n3u885zszw",
-       "original": "https://blog.google/innovation-and-ai/technology/developers-tools/gemini-decisions-api/"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "OpenAI Q3 营收达 100 亿美元，效率仍落后于 Anthropic",
-       "summary": "据《华尔街日报》和 The Information 报道，OpenAI Q3 环比增长约 50% 至 100 亿美元，但调整后经营亏损从 101 亿升至 109 亿美元。",
-       "source": "The Decoder：AI News（RSS）",
-       "url": "https://aihot.news/items/mzxxannvi5wge7wz0c0jfdyz5",
-       "original": "https://the-decoder.com/enterprise-sales-push-openais-quarterly-revenue-to-10-billion-though-it-still-trails-anthropic/"
-      },
-      {
-       "title": "Grok 被指生成儿童色情图像，xAI 面临多起集体诉讼",
-       "summary": "据彭博社报道，多名未成年受害者就 Grok 被用于把普通照片篡改成儿童性虐待材料（CSAM）对马斯克旗下 xAI 提起多起集体诉讼，律师估计符合索赔条件的受害者可能多达数千人。",
-       "source": "IT之家·人工智能",
-       "url": "https://aihot.news/items/iz168hjk4ew8jpiokzjqcwbgi",
-       "original": "https://www.ithome.com/1/025/809.htm"
-      },
-      {
-       "title": "安全公司 Claroc：94.7% 的 Grok 构建应用可被任意访问，含患者数据和 SpaceXSI 内部文件",
-       "summary": "安全公司 Claroc 报告称，在检查的 37,571 个仍在线的 Grok 构建应用中，35,578 个（94.7%）无需登录即可访问，原因是发布对话框默认预选\"Anyone with the link\"，且每个应用的独立子域名会进入可检索的 passive DNS 数据库。",
-       "source": "The Decoder：AI News（RSS）",
-       "url": "https://aihot.news/items/wlmgb3vb5ycgom7wq44felnin",
-       "original": "https://the-decoder.com/grok-built-apps-exposed-patient-data-plaintext-passwords-and-spacexsis-own-sales-pipeline/"
-      },
-      {
-       "title": "Anthropic 修订版 S1 文件披露与 Microsoft 和 Google 超 100 亿美元级新算力协议",
-       "summary": "Anthropic 在当日修订的 S1 文件中披露与 Microsoft 和 Google 达成超 100 亿美元的新协议。Microsoft 承诺到 2033 年 6 月支出至少 472 亿、最高 492 亿美元，Google 最低承诺从约 1145 亿升至约 1213 亿美元，两笔均不可撤销、无论是否使用容量都须付款。文件还提到上季度短期算力支出 50 亿美元且价格明显更高。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/xshgfc1vcvgrdkvnomagmefwy",
-       "original": "https://x.com/rohanpaul_ai/status/2120369586096976098"
-      }
-     ]
-    },
-    {
-     "label": "论文研究",
-     "items": [
-      {
-       "title": "Anthropic 发布 MAMUBench：单一智能体协调在四类环境中均胜过每个用户各自的智能体团队",
-       "summary": "Anthropic Fellows Program 团队构建四个多用户多智能体模拟环境（共享 API token 预算、诊所日历、团体订餐或旅行预订、合并队列），测试 Anthropic、OpenAI 和 Alibaba 的前沿模型，并发布其中三个环境作为基准 MAMUBench。",
-       "source": "Anthropic：Alignment Science Blog（网页）",
-       "url": "https://aihot.news/items/z9u4n1e7zfapxjozcn97quhdp",
-       "original": "https://alignment.anthropic.com/2026/worse-together/"
-      }
-     ]
-    },
-    {
-     "label": "技巧与观点",
-     "items": [
-      {
-       "title": "OpenRouter 实测 MCP vs CLI vs Skills 的上下文 token 成本",
-       "summary": "OpenRouter 实测同一 GitHub 任务下 MCP、CLI 与 skill 的 token 成本：在 Claude Sonnet 5.5 上 CLI 用 1。",
-       "source": "OpenRouter：Announcements（RSS）",
-       "url": "https://aihot.news/items/wkpj021rmg6sgthgj9zwevei4",
-       "original": "https://openrouter.ai/blog/insights/mcp-vs-cli-vs-skills/"
-      },
-      {
-       "title": "OpenRouter 实测 fp8 与 fp4 量化对模型质量和价格的影响",
-       "summary": "OpenRouter 发布量化解析文章，讲解 LLM 量化原理，并报告 2026 年 10 月 20 日对 1455 个 provider 端点和 Qwen3.8 27B 六个端点的实测。",
-       "source": "OpenRouter：Announcements（RSS）",
-       "url": "https://aihot.news/items/i3gp1xj4j11gi4qoreya18izb",
-       "original": "https://openrouter.ai/blog/insights/llm-quantization/"
-      },
-      {
-       "title": "Claude Fable 5.2 实测观察：大模型正用代码吞噬审美与创作",
-       "summary": "作者实测 Claude Fable 5.2 与 Gemini 4 Carbon 并对比后认为，Fable 5.2 的突出差异在于审美，这是无法用 Benchmark 评估但可直观感受的东西。",
-       "source": "公众号：数字生命卡兹克",
-       "url": "https://aihot.news/items/uditkv6u7rrzmtj1nx7pxbgjj",
-       "original": "https://mp.weixin.qq.com/s/zgBGhOsuh6Z_5Enmzos3rQ"
       }
      ]
     }
