@@ -3,12 +3,81 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-13 07:05:03",
+ "fetched_at": "2026-12-13 08:05:05",
  "count": 30,
- "event_total": 278,
- "earliest": "2026-11-13",
- "latest": "2026-12-12",
+ "event_total": 271,
+ "earliest": "2026-11-14",
+ "latest": "2026-12-13",
  "days": [
+  {
+   "date": "2026-12-13",
+   "generated_at": "2026-12-13T00:00:00.528Z",
+   "window_start": "2026-12-12T00:00:00.000Z",
+   "window_end": "2026-12-13T00:00:00.000Z",
+   "lead": {
+    "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+    "paragraph": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。"
+   },
+   "url": "https://aihot.news/daily/2026-12-13",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+       "summary": "https://x.com/OpenAI/status/2131466959531442389?a=YeSr2t86SCoYYs1Q-3M&s=20",
+       "source": "X：Arena (@arena)",
+       "url": "https://aihot.news/items/ds20e77g90x1qy6extieyq8ek",
+       "original": "https://x.com/arena/status/2131844174781845787"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "Anthropic 的 Ado Kukic 演示 Claude Code 新增 Learn by Doing 输出风格",
+       "summary": "Anthropic 开发者关系的 Ado Kukic 演示 Claude Code 的 Learn by Doing 输出风格：Claude 给出含 Context、Your Task 和 Guidance 的提示后暂停，等你写完代码并确认，它会先点评一条见解再继续。开启方式为在 v2.1.269 及以上版本运行 /output-style learning。",
+       "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+       "url": "https://aihot.news/items/rzr09pozfe2kkttrojcrtdb2s",
+       "original": "https://x.com/adocomplete/status/2131826423690109002"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "OpenAI 11月营收目标大面积未达成，增长明显放缓",
+       "summary": "据《华尔街日报》报道，OpenAI 11月多数营收目标未达成，企业产品销售额差 42%，企业客户销售环比仅增 1%，消费者业务增 6%，年化营收约 500 亿美元。放缓可能原因是年内降价和 GPT 6.2 反响平平，公司希望刚发布的 6.3 Astra 能扭转局面。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/ad7qr5798pxasn5gcbisi2a6z",
+       "original": "https://techcrunch.com/2026/12/12/openai-reportedly-sees-major-revenue-slowdown/"
+      },
+      {
+       "title": "PostHog 披露遭链式攻击事件，329 个第三方 AI 提供商密钥泄露",
+       "summary": "PostHog 安全团队披露，12 月 6 日至 8 日攻击者利用 MCP 服务器漏洞、SQL 注入和权限校验缺陷链式入侵其内部系统，目标是 OpenAI、Anthropic、Google 等提供商的 AI 推理密钥，共窃取 329 个密钥并查看 321 名客户的姓名和邮箱，影响不足 0.5% 的使用组织。",
+       "source": "Hacker News：AI 热帖",
+       "url": "https://aihot.news/items/f3sc75a437naq0c3l7o6bdwh2",
+       "original": "https://posthog.com/blog/posthog-attack-dec-2026"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "作者为 GPT-6.3 Astra 持久模式手搓自我打分提示语",
+       "summary": "作者为 GPT-6.3 Astra Persistent Mode（持久模式）编写了一个新提示语，加入执行过程中自我打分和自我修正的逻辑。提示词要求模型开工前复述理解并确认红线、及格线和止损线，之后进入自我打回循环，逐项核查未通过就改到通过，最终按成品、自检证据和待人工复核事项三部分交卷。",
+       "source": "X：卡尔的 AI 沃茨 (@aiwarts)",
+       "url": "https://aihot.news/items/l838nwkh4c0nd0x9o15ws8vl4",
+       "original": "https://x.com/aiwarts/status/2131591452425912595"
+      }
+     ]
+    }
+   ],
+   "event_count": 5
+  },
   {
    "date": "2026-12-12",
    "generated_at": "2026-12-12T02:07:50.785Z",
@@ -2794,124 +2863,6 @@
        "source": "OpenAI：失准报告与通报（网页）",
        "url": "https://aihot.news/items/wz5z4s95o7y82d8fk803hyr3x",
        "original": "https://alignment.openai.com/misalignment-reports/stopping-a-running-alignment-evaluation/"
-      }
-     ]
-    }
-   ],
-   "event_count": 12
-  },
-  {
-   "date": "2026-11-13",
-   "generated_at": "2026-11-13T00:00:48.174Z",
-   "window_start": "2026-11-12T00:00:00.000Z",
-   "window_end": "2026-11-13T00:00:00.000Z",
-   "lead": {
-    "title": "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
-    "paragraph": "NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。"
-   },
-   "url": "https://aihot.news/daily/2026-11-13",
-   "sections": [
-    {
-     "label": "模型发布/更新",
-     "items": [
-      {
-       "title": "Google DeepMind 发布 Gemini 4 Hydrogen",
-       "summary": "Google DeepMind 发布 Gemini 4 Hydrogen，定位快速执行日常编码与智能体工作流，面向 Gemini API、AI Studio、Gemini 应用、Google Search 等全层级开放。",
-       "source": "Google DeepMind：Blog（RSS）",
-       "url": "https://aihot.news/items/uy1ayrrlqx1snqsv4lub7whsa",
-       "original": "https://deepmind.google/blog/introducing-gemini-4-hydrogen/"
-      }
-     ]
-    },
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "Anthropic 推出 Claude Meetings，Claude 以参会者身份加入视频会议",
-       "summary": "Anthropic 推出 Claude Meetings beta，Claude 可作为可见参会者加入视频通话，在会中回答提问、协作创建文档和白板，并生成笔记和行动项。",
-       "source": "Claude：Blog（网页）",
-       "url": "https://aihot.news/items/l36ne5q2gsdx6thyia7fi10kn",
-       "original": "https://claude.com/blog/claude-meetings"
-      },
-      {
-       "title": "Anthropic 建议把 Claude Opus 5.5 作为知识工作的日常主力模型",
-       "summary": "Anthropic 宣布 Claude Opus 5.5 成为 Pro、Max、Ultra 和 Team 套餐的默认模型，并推荐将其作为研究、分析和写作等知识工作的日常主力。",
-       "source": "Claude：Blog（网页）",
-       "url": "https://aihot.news/items/t5pucqx6ac58z0ed1b0875ci0",
-       "original": "https://claude.com/blog/using-claude-opus-5-5-as-your-daily-driver-for-knowledge-work"
-      },
-      {
-       "title": "Google 智能眼镜开放预购，12 月 10 日发货",
-       "summary": "Josh Woodward 宣布 Google 智能眼镜开启预购，用户可在 https://glasses.google 下单，12 月 10 日发货。首批用户可到部分 Warby Parker、Gentle Monster 和 Google 门店试戴体验。",
-       "source": "X：Josh Woodward (@joshwoodward, Google Labs VP)",
-       "url": "https://aihot.news/items/hjhcsj440ym8b7ynttcx4433j",
-       "original": "https://x.com/joshwoodward/status/2120990821902397885"
-      },
-      {
-       "title": "Replit Agent 新增代购能力和 Google Ads 投放功能",
-       "summary": "Replit 给 Replit Agent 新增两项能力：通过 Stripe Link 和 Visa 为企业代购物资，以及在 Replit 内直接创建和投放 Google Ads 覆盖 Search、YouTube 等渠道。",
-       "source": "Replit：Blog（RSS）",
-       "url": "https://aihot.news/items/k7sfjumcmtq0zswb5yj5kmju1",
-       "original": "https://replit.com/blog/replit-agent-ads-commerce"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "NVIDIA 宣布 CEO 变动：Jensen Huang 辞任，CFO Colette Kress 出任临时 CEO",
-       "summary": "NVIDIA 董事会宣布 Jensen Huang 即刻辞去总裁、CEO 及董事职务，CFO Colette Kress 被任命为临时 CEO，直至选定永久继任者，董事会已启动内外部人选遴选。",
-       "source": "NVIDIA：Newsroom（RSS）",
-       "url": "https://aihot.news/items/qsbjbz754aodhcijq56puh6va",
-       "original": "https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition"
-      },
-      {
-       "title": "Anthropic 官宣首次公开募股（IPO）",
-       "summary": "Anthropic 官方宣布启动首次公开募股（IPO），并公布入口 ipo.anthropic.com。Anthropic 已向 SEC 提交注册声明及招股说明书，证券在注册声明生效前不得出售，初步招股说明书可经高盛与摩根士丹利获取。",
-       "source": "X：Anthropic (@AnthropicAI)",
-       "url": "https://aihot.news/items/k99zjo9hbtous9r6vmmz7pxyh",
-       "original": "https://x.com/AnthropicAI/status/2120841731302154708"
-      },
-      {
-       "title": "Jensen Huang 辞任 Nvidia CEO 后对 AI 经济的五点影响分析",
-       "summary": "Tomasz Tunguz 分析 Jensen Huang 即日辞任 Nvidia 总裁、CEO 及董事后对 AI 行业的影响，CFO Colette Kress 出任临时 CEO。",
-       "source": "Tomasz Tunguz 博客（VC 分析）",
-       "url": "https://aihot.news/items/ivpl9ziip8mpoa90avi3ke9pj",
-       "original": "https://tomtunguz.com/the-impact-of-jensens-resignation/"
-      },
-      {
-       "title": "民主党对 Nvidia 对华芯片销售启动调查，致函质疑黄仁勋与特朗普的安排",
-       "summary": "民主党议员 Rep. Richard Neal 和 Sen. Ron Wyden 就特朗普政府处理 Nvidia 对华芯片销售一事开启调查，并致函商务部长 Howard Lutnick 要求保存相关记录。",
-       "source": "TechCrunch：AI（RSS）",
-       "url": "https://aihot.news/items/cfh0nazzl7eedgttz8n99fza4",
-       "original": "https://techcrunch.com/2026/11/12/democrats-launch-nvidia-investigation-write-scathing-letter-on-huangs-scheme-with-trump/"
-      },
-      {
-       "title": "Rohan Paul 类比乔布斯被逐，评 NVIDIA 放走黄仁勋",
-       "summary": "Lex Fridman 发文称 NVIDIA 让黄仁勋离开对美国和人类都是巨大错误，堪比 Apple 当年解雇 Steve Jobs 但影响更大，并为其品格辩护、回应间谍传闻。Rohan Paul 转引并列举 Atari 1978（Nolan Bushnell）、Apple 1985（Steve Jobs）、Uber 2017（Travis Kalanick）、OpenAI 2023（Sam Altman），称每隔几年董事会就会重新认识到创始人本身就是战略。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/k1kga19xtdab67lhplor8he8n",
-       "original": "https://x.com/rohanpaul_ai/status/2120994977421705296"
-      }
-     ]
-    },
-    {
-     "label": "技巧与观点",
-     "items": [
-      {
-       "title": "OpenRouter 详解自纠错网站本地化流水线：GPT-6.1 Sol 翻译 7 种语言全站约 $460",
-       "summary": "OpenRouter 上线简体中文、日语等 7 种语言 Beta 本地化，并详解配套的自纠错翻译流水线：GPT-6.1 Sol 翻译 16,918 条字符串，经代码检查、同模型校验和每日 AI 审查重试，最坏情况每条约 20 次模型调用。全站重译 7 种语言约 $460，约为 Smartling 机器翻译牌价的 6%，错误报告会转化为术语规则、风格注释或评测用例。",
-       "source": "OpenRouter：Announcements（RSS）",
-       "url": "https://aihot.news/items/cve017k4le2q7l8x1bfr2xdjx",
-       "original": "https://openrouter.ai/blog/announcements/openrouter-in-8-languages/"
-      },
-      {
-       "title": "OpenRouter 实测六模型并给出四层防护，解决 AI Agent 无限循环烧钱问题",
-       "summary": "OpenRouter 发布教程，讲解 AI Agent 因工具反复失败而陷入无限循环的成因，并给出四层防护：doom-loop 检测、loopKey 参数归一化、stopWhen 步数与成本上限、API key 信用额度。",
-       "source": "OpenRouter：Announcements（RSS）",
-       "url": "https://aihot.news/items/vq9nwgwhtm31cgoliyb7ydyde",
-       "original": "https://openrouter.ai/blog/tutorials/ai-agent-infinite-loop/"
       }
      ]
     }
