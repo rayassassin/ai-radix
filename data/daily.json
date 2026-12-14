@@ -3,12 +3,50 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-14 07:05:03",
+ "fetched_at": "2026-12-14 08:05:05",
  "count": 30,
- "event_total": 271,
- "earliest": "2026-11-14",
- "latest": "2026-12-13",
+ "event_total": 261,
+ "earliest": "2026-11-15",
+ "latest": "2026-12-14",
  "days": [
+  {
+   "date": "2026-12-14",
+   "generated_at": "2026-12-14T00:00:00.523Z",
+   "window_start": "2026-12-13T00:00:00.000Z",
+   "window_end": "2026-12-14T00:00:00.000Z",
+   "lead": {
+    "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+    "paragraph": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。"
+   },
+   "url": "https://aihot.news/daily/2026-12-14",
+   "sections": [
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "Advent of Claude 2026 Day 13：演示在 Claude API 中使用 Agent Skills 生成 .pptx",
+       "summary": "Anthropic 的 Ado Kukic 在 Advent of Claude 2026 第 13 天演示 Claude Platform API 中的 Agent Skills 用法：向 Messages 请求中加入 Skills 并索要幻灯片，可直接返回真实的 .pptx 文件。官方预置的 pptx、xlsx、docx、pdf Skills 以及用户自行上传的 Skills 都能在请求中加载。",
+       "source": "X：Ado Kukic（Anthropic 开发者关系，Claude Code） (@adocomplete)",
+       "url": "https://aihot.news/items/ow10kqsgafqdww9560hrxw1dj",
+       "original": "https://x.com/adocomplete/status/2132219006992142626"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "数学教授评 OpenAI 扩展黎曼猜想证明：像超人类 AI 营造的迷幻梦境",
+       "summary": "OpenAI 发布 12 篇数学论文，其中约 150 页的扩展黎曼猜想证明被数学教授 Abhishek Saha 评价为依赖 AI 生成的另两篇论文、不同于人类数论传统的全新理论。",
+       "source": "The Decoder：AI News（RSS）",
+       "url": "https://aihot.news/items/x0elp4jpmq1w5lgk4dchajgeh",
+       "original": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"
+      }
+     ]
+    }
+   ],
+   "event_count": 2
+  },
   {
    "date": "2026-12-13",
    "generated_at": "2026-12-13T00:00:00.528Z",
@@ -2755,119 +2793,6 @@
     }
    ],
    "event_count": 6
-  },
-  {
-   "date": "2026-11-14",
-   "generated_at": "2026-11-14T00:00:30.118Z",
-   "window_start": "2026-11-13T00:00:00.000Z",
-   "window_end": "2026-11-14T00:00:00.000Z",
-   "lead": {
-    "title": "Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会",
-    "paragraph": "Nvidia 前CEO黄仁勋辞职后，以色列科技界关注这家在其拥有6000名员工和最大海外研发中心的公司是否会继续深耕以色列。多位以色列投资人认为，Nvidia 决策放缓可能给 AI 芯片和推理软件领域的竞争者留出空间，但如果不确定性也拖慢 AI 支出，竞争者面对的可能是更小的市场机会。"
-   },
-   "url": "https://aihot.news/daily/2026-11-14",
-   "sections": [
-    {
-     "label": "模型发布/更新",
-     "items": [
-      {
-       "title": "Edge0 开源 145B 端侧模型，可在笔记本本地运行",
-       "summary": "Edge0 宣布开源 Edge0-145B 与 Edge0-120B 模型及统一推理框架和部署工具，称 Edge0-145B 是首个可在个人电脑本地运行的 145B 参数开源模型。",
-       "source": "Hacker News：AI 热帖",
-       "url": "https://aihot.news/items/icmwp7qazk244f7fn6zlw8882",
-       "original": "https://edge0.ai/blog/introducing-edge0-145b-frontier-ai-capabilities-on-your-own-computer"
-      }
-     ]
-    },
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "DeepSeek 开放全家桶应用 API：联网搜索、文件输入、阅读链接等能力面向开发者",
-       "summary": "DeepSeek 在 API 中开放此前 App 对话服务所用的能力，开发者开启对应参数即可使用，工具调用与上下文拼接由服务端完成。",
-       "source": "DeepSeek：API 更新日志",
-       "url": "https://aihot.news/items/nnbnoebf6mvo97usmwj5wziyl",
-       "original": "https://api-docs.deepseek.com/zh-cn/updates/#发布全家桶应用-api"
-      },
-      {
-       "title": "ChatGPT 推出 ChatGPT Wallet，dot 可在用户批准下代为完成购买",
-       "summary": "ChatGPT 官方账号宣布推出 ChatGPT Wallet，dot 可在用户批准下安全地代用户完成购买。智能体支付时不会接触用户的实际卡号信息，每笔购买都需要通过安全检查。该功能即日起在美国向 Pro 订阅用户的 dot 推出，详情见 https://openai.com/index/introducing-chatgpt-wallet/。",
-       "source": "X：ChatGPT (@ChatGPT)",
-       "url": "https://aihot.news/items/vot1htumxjgnb0i88rbq3zsuq",
-       "original": "https://x.com/ChatGPT/status/2121283151729496235"
-      },
-      {
-       "title": "llama.cpp v1.0.0 发布，本地运行 AI 模型迎来首个稳定大版本",
-       "summary": "Hugging Face CEO Clément Delangue 与 @ggerganov 宣布 llama.cpp v1.0.0 发布，这是这个最常用的本地运行 AI 模型库的首个完全稳定大版本。作者称用户可在手机、笔记本和工作站上免费掌控自己的智能，不向任何人发送数据，并承诺支持所有硬件、平台和模型类型，让 AI 分布式而非集中于少数硅谷机构。",
-       "source": "X：Clément Delangue（Hugging Face CEO） (@ClementDelangue)",
-       "url": "https://aihot.news/items/um8pmpa91qn1ymvx3pux0sq1x",
-       "original": "https://x.com/ClementDelangue/status/2121260104913768931"
-      },
-      {
-       "title": "Google 展示 Antigravity /teamwork 多智能体协作成果并开放给研究者使用",
-       "summary": "Google Research 介绍其团队与学术伙伴用 Antigravity 的 /teamwork 多智能体工作流配合 Gemini 4 Argon、Carbon、Hydrogen 模型，在信息论、形式化验证、分子结构和内核优化等领域取得多项成果。",
-       "source": "Google Research：Blog（网页）",
-       "url": "https://aihot.news/items/h0obmlpmc44dqk1da164ca1z7",
-       "original": "https://research.google/blog/advancing-science-engineering-with-antigravitys-teamwork-feature/"
-      },
-      {
-       "title": "Sierra 发布 Personal Agent Protocol（Poppy）v1.0",
-       "summary": "Sierra 宣布 Personal Agent Protocol（Poppy）v1.0 正式可用，该协议定义个人智能体如何通过企业智能体、网站和 API 与公司交互，主要基于 MCP、OpenAPI、UCP 等现有标准构建，认证通过 OAuth 由客户控制权限。",
-       "source": "Sierra：Blog（RSS）",
-       "url": "https://aihot.news/items/z4wsrxr1xmhg3lq3y0ouq5rmr",
-       "original": "https://sierra.ai/blog/releasing-poppy"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "Nvidia 领导层变动引发以色列科技界关注，投资人认为挑战者或有机会",
-       "summary": "Nvidia 前CEO黄仁勋辞职后，以色列科技界关注这家在其拥有6000名员工和最大海外研发中心的公司是否会继续深耕以色列。多位以色列投资人认为，Nvidia 决策放缓可能给 AI 芯片和推理软件领域的竞争者留出空间，但如果不确定性也拖慢 AI 支出，竞争者面对的可能是更小的市场机会。",
-       "source": "TechCrunch：AI（RSS）",
-       "url": "https://aihot.news/items/pdhda5tufq7ubi8w17bys7w66",
-       "original": "https://techcrunch.com/2026/11/13/israels-vcs-see-opportunity-for-challengers-in-nvidias-turmoil/"
-      },
-      {
-       "title": "Anthropic 直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 炉边谈话并披露 SEC 注册声明",
-       "summary": "Anthropic 预告美东时间中午 12 点直播 Dario Amodei 与 JPMorgan CEO Jamie Dimon 的炉边谈话，链接为 https://www.youtube.com/live/YHEaEpeY3ew。",
-       "source": "X：Anthropic (@AnthropicAI)",
-       "url": "https://aihot.news/items/vsfne926njom5wnadceo8r04m",
-       "original": "https://x.com/AnthropicAI/status/2121272083863011714"
-      },
-      {
-       "title": "Nvidia 内部建议箱帖文获超 1600 条评论，多数员工请愿黄仁勋回归",
-       "summary": "据 WIRED 报道，Nvidia 内部建议箱一则帖文获得超过 1600 条评论，多数员工支持恢复黄仁勋的前 CEO 职位。该帖文由一位资深工程师在黄仁勋辞职前撰写，要求董事会先公布调查结果并对员工进行投票调查。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/x7omcgiafs8nml9fnrog3sg9w",
-       "original": "https://x.com/rohanpaul_ai/status/2121135206342275529"
-      },
-      {
-       "title": "NVIDIA 副总裁 Bryan Catanzaro 澄清要求恢复 Jensen 职务的信件系伪造",
-       "summary": "Rohan Paul 转发 NVIDIA 应用深度学习研究副总裁 Bryan Catanzaro 的声明：网上流传一封要求 NVIDIA 董事会恢复 Jensen Huang 职务、并声称有他参与的信件，Catanzaro 明确该信是伪造的，即使真实他也不会签署。他表示对 Jensen 离开 NVIDIA 感到悲痛，同时完全支持董事会，并称与 Colette 共事多年，全力支持她。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/kei20gkia8a0vhknc859jsfqr",
-       "original": "https://x.com/rohanpaul_ai/status/2121354165352096179"
-      },
-      {
-       "title": "研究报告称中国最强 AI 模型使用了被禁出口的 Nvidia Blackwell 芯片训练",
-       "summary": "Will DePue 领导的非营利研究组织 Unemployment Labs 分析 DeepSeek、月之暗面、MiniMax 和蚂蚁集团开源模型权重，发现 Kimi K3 与 DeepSeek V4 等最受关注模型带有 Blackwell 芯片训练痕迹。",
-       "source": "TechCrunch：AI（RSS）",
-       "url": "https://aihot.news/items/q92ir58jcjtp3g9fn11jlb6ei",
-       "original": "https://techcrunch.com/2026/11/13/export-banned-nvidia-chips-are-behind-chinas-most-powerful-ai-models-uh-oh-jensen/"
-      },
-      {
-       "title": "OpenAI 披露 GPT-6 Astra 误停运行中对齐评估的失准事故",
-       "summary": "OpenAI 发布失准报告，2026 年 10 月 8 日一名研究员要求 GPT-6 Astra 持续运行基于 ARC white-box estimation challenge 的对齐评估，模型将工作误判为被禁止的能力开发，主动终止了正在运行的评估任务。",
-       "source": "OpenAI：失准报告与通报（网页）",
-       "url": "https://aihot.news/items/wz5z4s95o7y82d8fk803hyr3x",
-       "original": "https://alignment.openai.com/misalignment-reports/stopping-a-running-alignment-evaluation/"
-      }
-     ]
-    }
-   ],
-   "event_count": 12
   }
  ]
 }
