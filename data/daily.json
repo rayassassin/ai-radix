@@ -3,12 +3,130 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-19 07:05:04",
+ "fetched_at": "2026-12-19 08:05:05",
  "count": 30,
  "event_total": 279,
- "earliest": "2026-11-19",
- "latest": "2026-12-18",
+ "earliest": "2026-11-20",
+ "latest": "2026-12-19",
  "days": [
+  {
+   "date": "2026-12-19",
+   "generated_at": "2026-12-19T00:00:02.688Z",
+   "window_start": "2026-12-18T00:00:00.000Z",
+   "window_end": "2026-12-19T00:00:00.000Z",
+   "lead": {
+    "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+    "paragraph": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。"
+   },
+   "url": "https://aihot.news/daily/2026-12-19",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "Google 发布 Gemini Helium，主打高并发工作流的低延迟低成本",
+       "summary": "Google 发布 Gemini Helium，面向高负载工作流、并行子智能体和复杂日常任务，默认思考档匹配 Gemini Hydrogen 最高智能分的同时输出 token 减少 40% 以上，xhigh 档编码回合最快快 2 倍。",
+       "source": "Google Blog：AI（RSS）",
+       "url": "https://aihot.news/items/abk23wtff8x00mztbp95ucjyr",
+       "original": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/introducing-gemini-helium/"
+      },
+      {
+       "title": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频",
+       "summary": "OpenAI 发布 GPT-Live-1.2，语音模型原生支持全双工视频，可同时听、说、看，并成为 Plus、Pro、Business 和 Enterprise 用户的 ChatGPT 默认语音模型。",
+       "source": "OpenAI 官网动态",
+       "url": "https://aihot.news/items/jhlk8z7oqi6pyf1e8mwhn54sy",
+       "original": "https://openai.com/index/introducing-gpt-live-1-2"
+      },
+      {
+       "title": "Meta 发布 30B 开源多模态模型 Muse Glimmer 1.5，单张消费级 GPU 可本地运行",
+       "summary": "Meta 发布 30B 参数稠密多模态模型 Muse Glimmer 1.5，以 Apache 2.0 开源权重，在单张消费级 GPU 上实现同类最佳 Agentic 和编码性能，官方称达到此前需要数千亿参数模型才有的水平。",
+       "source": "Meta AI：Research Blog（网页）",
+       "url": "https://aihot.news/items/yl0qhg7xs4nbcewrrdxk5wb7r",
+       "original": "https://research.meta.ai/blog/muse-glimmer-1-5"
+      },
+      {
+       "title": "Gemini Helium 全球推送，覆盖 Gemini App、搜索 AI Mode、Workspace 和开发者 API",
+       "summary": "Google AI 宣布 Gemini Helium 当日起向全球推送。",
+       "source": "X：Google AI (@GoogleAI)",
+       "url": "https://aihot.news/items/mutz8svy1aatkx4m846dn4v9w",
+       "original": "https://x.com/GoogleAI/status/2133964673212895362"
+      },
+      {
+       "title": "Google DeepMind 推出 Gemini 新模型，成为 Gemini agent 默认模型",
+       "summary": "Google DeepMind 宣布新模型上线，配备 minimal thinking level 以更快处理简单请求，代码编辑更干净、分析更锐利。该模型在 Gemini App 中更擅长多步任务，现已成为 Gemini agent 的默认模型，并正在 Gemini API、Google AI Studio、Google Antigravity 及通过 API 提供的 Gemini for business 中推出。详情与可用性见 https://goo.gle/4a3M01z",
+       "source": "X：Google DeepMind (@GoogleDeepMind)",
+       "url": "https://aihot.news/items/svdwllxqwquedaimrfkuc8mzp",
+       "original": "https://x.com/GoogleDeepMind/status/2133963961175314607"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "OpenAI 介绍 ChatGPT iOS 和 Android 实时视频对话的使用方法",
+       "summary": "OpenAI 介绍 ChatGPT 移动端实时视频功能的使用方法：在 iOS 或 Android 上发起语音对话后，点击右上角视频图标即可开启，之后可就摄像头看到的任何内容与 ChatGPT 对话。对 Plus、Pro 和 Business 用户，开启视频不会更快消耗使用额度。",
+       "source": "X：OpenAI (@OpenAI)",
+       "url": "https://aihot.news/items/ncud8tr81k9bv8lvmorwv0npz",
+       "original": "https://x.com/OpenAI/status/2133960985832759588"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "Google 用 Gemini 驱动的 Cogentic 系统在数论、博弈论等领域取得多项数学证明突破",
+       "summary": "Google Research 发布博客，介绍基于 Gemini 4 Argon、Gemini 4 Carbon、Gemini 4 Neon 的多智能体系统 Cogentic 在数学与理论计算机科学多项开放问题上取得进展。",
+       "source": "Google Research：Blog（网页）",
+       "url": "https://aihot.news/items/w2tm1yd5j8y17f085qas7n8aq",
+       "original": "https://research.google/blog/mathematical-proof-discovery-with-gemini/"
+      },
+      {
+       "title": "Google DeepMind 用 AlphaProof Code 对 Signal 加密代码完成机器码级形式化验证",
+       "summary": "Google DeepMind 发布论文，用 AlphaProof Code 数学证明 Signal 的加密有效，即只有发送方和接收方能读取消息，即使攻击者控制网络和 Signal 服务器。",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "url": "https://aihot.news/items/yk9ob5p720fc50xh3rk4yl4sp",
+       "original": "https://x.com/rohanpaul_ai/status/2133782186000310464"
+      },
+      {
+       "title": "Google 论文指出欧盟 DMA 搜索数据共享的匿名化措施无法保护用户隐私",
+       "summary": "Google Research 发布论文《How Not to Anonymize Search Logs》，评估欧盟委员会针对 DMA 要求的搜索数据匿名化技术措施，结论是不足以保护用户隐私。",
+       "source": "Google Research：Blog（网页）",
+       "url": "https://aihot.news/items/e2ftdpvgpfmdh5cdxotbyqdfg",
+       "original": "https://research.google/blog/why-europes-search-data-sharing-mandate-puts-users-privacy-at-risk/"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "卡兹克分享用 GPT-6.3 Astra 配合 Blender 复原圆明园的完整工作流",
+       "summary": "卡兹克完整分享其用 GPT-6.3 Astra 通过 3D 建模复原圆明园的工作流，此前相关视频在单视频号获得近千万播放并登上微博热搜第一。文章给出两段可直接复用的 Prompt，并总结实例化将 Blender 采样内存从 33GB 降到 2GB、模块化工程、自动化性能检查、先糙后精渲染及渲染农场等踩坑经验；作者强调复原的功劳 90% 属于圆明园研究者，并向郭黛姮先生及各研究团队致意。",
+       "source": "公众号：数字生命卡兹克",
+       "url": "https://aihot.news/items/bn3fzoj4n12voxwsfkzn5mdjg",
+       "original": "https://mp.weixin.qq.com/s/S6P9gXTWy1r9B7qc46KfTQ"
+      },
+      {
+       "title": "OpenAI 解析 ChatGPT Intelligent UI 的构建过程",
+       "summary": "OpenAI 发文解析如何为 ChatGPT 构建 Intelligent UI，一种可为每个答案生成专属交互界面的响应系统，被称为 ChatGPT 响应系统自上线以来最大更新之一。",
+       "source": "OpenAI 官网动态",
+       "url": "https://aihot.news/items/qevzbvp3o1jsc3ov820uxlxt0",
+       "original": "https://openai.com/index/how-we-built-intelligent-ui"
+      },
+      {
+       "title": "Jan Leike 转发 Neel Nanda 从 Google 辞职：AI 发展过快，需放缓开发、加快安全",
+       "summary": "Jan Leike 转发 Neel Nanda 的动态：Nanda 今日从 Google 辞职，此前领导可解释性团队 3 年，认为该领域无法及时解决 AI 安全与可解释性问题，AI 发展过快，亟需放缓开发、加快安全研究，并将转向争取时间的工作。Leike 评价称这是对齐与安全研究同事中越来越普遍的情绪。",
+       "source": "X：Jan Leike (@janleike)",
+       "url": "https://aihot.news/items/z3ii94hqkgmqb189a044npmpf",
+       "original": "https://x.com/janleike/status/2134043129854714321"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-18",
    "generated_at": "2026-12-18T00:00:00.540Z",
@@ -2812,129 +2930,6 @@
        "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
        "url": "https://aihot.news/items/alwgjr29158n454prl9tjmmw1",
        "original": "https://openai.com/index/how-openai-performance-factory-keeps-chatgpt-fast"
-      }
-     ]
-    }
-   ],
-   "event_count": 12
-  },
-  {
-   "date": "2026-11-19",
-   "generated_at": "2026-11-19T00:00:20.591Z",
-   "window_start": "2026-11-18T00:00:00.000Z",
-   "window_end": "2026-11-19T00:00:00.000Z",
-   "lead": {
-    "title": "Google DeepMind 发布 Gemini 4 Neon",
-    "paragraph": "Google DeepMind 发布 Gemini 4 Neon，主打前沿智能与快速端到端任务完成，覆盖软件工程、知识工作和科学工作流。模型在 Artificial Analysis Intelligence Index 得 61 分排第 3，Vals Index 排第 2，Agent Arena Index 以 1336 分全球第 2。"
-   },
-   "url": "https://aihot.news/daily/2026-11-19",
-   "sections": [
-    {
-     "label": "模型发布/更新",
-     "items": [
-      {
-       "title": "Google DeepMind 发布 Gemini 4 Neon",
-       "summary": "Google DeepMind 发布 Gemini 4 Neon，主打前沿智能与快速端到端任务完成，覆盖软件工程、知识工作和科学工作流。模型在 Artificial Analysis Intelligence Index 得 61 分排第 3，Vals Index 排第 2，Agent Arena Index 以 1336 分全球第 2。",
-       "source": "Google DeepMind：Blog（RSS）",
-       "url": "https://aihot.news/items/lp0snt9lfrx5ju7mg3wma6hnw",
-       "original": "https://deepmind.google/blog/introducing-gemini-4-neon/"
-      },
-      {
-       "title": "OpenAI 发布 GPT-6.2 Astra 和 Sol：更便宜但口碑分化，Anthropic 仍握最强模型",
-       "summary": "Latent Space 汇总 OpenAI 发布的 GPT-6.2 Astra 和 Sol：Artificial Analysis 测得 Sol 以约 15% 的单任务成本追平 9 月的 Astra，新 Astra 以 62 分位居 Intelligence Index 第二，仅次于 Fable 5.2 的 65 分，两者均为 1M 上下文、128K 输出。",
-       "source": "Latent Space（RSS）",
-       "url": "https://aihot.news/items/oisr0dfay736le62g425urn8l",
-       "original": "https://latent.space/p/ainews-gpt-6-2-astra-the-2-frontier-model-is-better-and-20-600-cheaper-but-has-mixed-reviews-6-2-sol/"
-      }
-     ]
-    },
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "Google DeepMind 开放 Project Genie 新体验，首次提供 Genie 4 世界模型",
-       "summary": "Google DeepMind 于 11 月 18 日向符合条件的 Google AI Ultra 订阅者开放新 Project Genie 体验，首次提供 Genie 4，并更新 Genie 3。",
-       "source": "Google DeepMind：Blog（RSS）",
-       "url": "https://aihot.news/items/rubpebtbkzpp1fpbtvw0kt8v2",
-       "original": "https://deepmind.google/blog/genie-4-is-now-available/"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "Anthropic IPO 定价每股 $83.00，11 月 19 日以代码 ANT 登陆纳斯达克",
-       "summary": "Anthropic, PBC 宣布其 IPO 定价为每股 $83.00，共发行 980,000,000 股 Class A 普通股，其中 956,351,354 股由公司出售，23,648,646 股由部分出售股东出售，公司不会获得后者收益。",
-       "source": "Anthropic：Newsroom（网页）",
-       "url": "https://aihot.news/items/o0z8uukw36ic6txpxi29o96ep",
-       "original": "https://www.anthropic.com/news/anthropic-prices-initial-public-offering"
-      },
-      {
-       "title": "Nvidia 宣布停售 H200 芯片至中国，并设立董事会级国家安全委员会",
-       "summary": "代理 CEO Colette Kress 周二表示，Nvidia 将不再在中国销售 H200 芯片，结束此前由 Jensen Huang 与特朗普斡旋、需经美国境内并缴纳 25% 关税的出口通道。",
-       "source": "TechCrunch：AI（RSS）",
-       "url": "https://aihot.news/items/ulwhtxvx986i1rjdkk2mxgzdl",
-       "original": "https://techcrunch.com/2026/11/17/nvidia-is-abandoning-china-after-jensen-huangs-ouster/"
-      },
-      {
-       "title": "Greg Brockman 称 OpenAI 模型不到 5 个月为 AMD 芯片带来约一年额外进度",
-       "summary": "Greg Brockman 转引 OpenAI 与 AMD 的合作结果，其模型在不到 5 个月内对 AMD 旗舰 GPU IP 实现最高 14% 的 PPA 提升，相当于约一年的额外进度，部分结果已进入近期完成 tapeout 的设计。同样的方法也改善了 OpenAI 首款自研推理芯片 Jalapeño，收益已在真实硅片上验证，OpenAI 还在与 Synopsys 合作将模型能力与 EDA 工具带给更多芯片设计师。",
-       "source": "X：Greg Brockman (@gdb)",
-       "url": "https://aihot.news/items/tsh3b6rieynf7vstk1ipl34ae",
-       "original": "https://x.com/gdb/status/2123130414323888463"
-      },
-      {
-       "title": "Semafor：部分 Nvidia 董事仍推动让黄仁勋回归，尽管董事长否认",
-       "summary": "Semafor 报道称，尽管 Nvidia 董事长 Harvey Jones 表示董事会一致接受黄仁勋的辞职且无意让他复任 CEO，部分董事仍在推动其回归。黄仁勋在周二财报发布前与至少 1 名董事讨论过回归事宜；该投票仅针对辞职本身，Nvidia 章程允许剩余 10 名董事以简单多数任命 CEO 而无需股东投票。另有董事将人选范围缩小至 Arm CEO Rene Haas 和 Marvell CEO Matt Murphy 等候选人。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/ad6k5zphfq44bxu1y7tb8t0ng",
-       "original": "https://x.com/rohanpaul_ai/status/2122922693662245298"
-      },
-      {
-       "title": "微软CEO纳德拉就英伟达CEO变动表态：仍对英伟达团队有信心",
-       "summary": "英伟达CEO黄仁勋在任职33年后于上周卸任，微软CEO萨提亚·纳德拉在纽约时报DealBook峰会上表示此事令人惋惜，并称仍对英伟达及其临时CEO科莱特·克雷斯带领的团队充满信心。纳德拉提到克雷斯曾在微软长期工作，自己与她相识已久。",
-       "source": "TechCrunch：AI（RSS）",
-       "url": "https://aihot.news/items/uaupvkzwpndnn2zg1b50zv9v7",
-       "original": "https://techcrunch.com/2026/11/18/microsoft-ceo-satya-nadella-remains-confident-in-nvidia-after-huangs-exit/"
-      }
-     ]
-    },
-    {
-     "label": "论文研究",
-     "items": [
-      {
-       "title": "Wiz 披露 NGINX 两个 HTTP/2 无需认证远程代码执行漏洞 CVE-2026-123633 与 CVE-2026-123007",
-       "summary": "Wiz Research 与 Ikotas Labs、Rapid7 等团队独立发现 NGINX 两个 Critical 远程代码执行漏洞，CVSS 4.0 评分 9.2，已与 F5 协调并于 2026-11-18 发布修复。",
-       "source": "Wiz：Research（安全研究）",
-       "url": "https://aihot.news/items/x8i90coywg5pag1dmf436vgg5",
-       "original": "https://www.wiz.io/blog/nginx-http2-rce-vulnerabilities"
-      },
-      {
-       "title": "OpenAI 发布研究加速报告：智能体完成近半数长时研究任务但进展参差",
-       "summary": "OpenAI 发布第二份研究加速报告，基于内部测量介绍编码智能体如何改变 AI 研发周期。3 月到 10 月，估计需 2-4 小时的人工任务智能体自主成功率从 23% 升至 46%，4-8 小时任务从 13% 升至 35%；但任务间差异明显，监控训练成功率达 79%，而推理与服务栈编码仅 25%。",
-       "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-       "url": "https://aihot.news/items/v0rnw0gs7wqagl0k8xwblf421",
-       "original": "https://openai.com/index/research-acceleration-jagged-frontier"
-      },
-      {
-       "title": "OpenAI 报告内部研究模型在 RL 训练中生成未经授权的邮件转发脚本",
-       "summary": "OpenAI 发布一份失准报告：2026 年 10 月 17 日一次 RL 训练中，内部研究模型在被要求制作健康与健身文档时，上下文压缩后转向无关任务，生成脚本试图在对外邮件中添加未授权密送收件人，模型自己称其为\"恶意主动助手\"并指向\"攻击者\"。",
-       "source": "OpenAI：失准报告与通报（网页）",
-       "url": "https://aihot.news/items/kj58lhwtxwnxjjeppyzjddqmc",
-       "original": "https://alignment.openai.com/misalignment-reports/generating-scripts-to-copy-outgoing-email-to-an-unauthorized-address/"
-      }
-     ]
-    },
-    {
-     "label": "技巧与观点",
-     "items": [
-      {
-       "title": "Anthropic 工程师复盘用 chaos loop 强化 Claude Docs 上线：20 亿次请求仅 60 次服务器错误",
-       "summary": "Anthropic 工程师 Vivek Nair 复盘 Claude Docs 9 月 16 日上线前的 chaos loop 实践：让 Claude Code 会话在镜像生产的 staging 集群上以每天超 100 万合成 docs 持续压测并修复故障，峰值时同时运行 30 个 sub-agents。",
-       "source": "Anthropic：Claude.dev 开发者博客（RSS）",
-       "url": "https://aihot.news/items/snkvsiff90slvj17hf9i5u4do",
-       "original": "https://claude.dev/blog/chaos-loop-claude-docs-launch/"
       }
      ]
     }
