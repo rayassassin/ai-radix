@@ -3,12 +3,135 @@
  "source_url": "https://aihot.news/daily",
  "source_note": "标题、摘要与链接版权归 AIHOT 及各原始信源所有，此处仅作索引与引用，详情请前往原文。",
  "api_doc": "https://aihot.news/api/v1/agent",
- "fetched_at": "2026-12-22 07:05:04",
+ "fetched_at": "2026-12-22 08:05:05",
  "count": 30,
- "event_total": 263,
- "earliest": "2026-11-22",
- "latest": "2026-12-21",
+ "event_total": 269,
+ "earliest": "2026-11-23",
+ "latest": "2026-12-22",
  "days": [
+  {
+   "date": "2026-12-22",
+   "generated_at": "2026-12-22T00:00:00.429Z",
+   "window_start": "2026-12-21T00:00:00.000Z",
+   "window_end": "2026-12-22T00:00:00.000Z",
+   "lead": {
+    "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+    "paragraph": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。"
+   },
+   "url": "https://aihot.news/daily/2026-12-22",
+   "sections": [
+    {
+     "label": "模型发布/更新",
+     "items": [
+      {
+       "title": "Anthropic 发布 Claude Opus 5.6 与 Sonnet 5.6",
+       "summary": "Anthropic 发布 Claude Opus 5.6 和 Claude Sonnet 5.6，主打更强的编码、分析与视觉空间能力，定价与前代持平，Sonnet 5.6 成为 claude.ai 免费计划新默认模型。官方公告给出两代新模型的基准对比、定价与安全防护细节，读者可据此评估升级或换用哪款模型。",
+       "source": "Anthropic：Newsroom（网页）",
+       "url": "https://aihot.news/items/cj19hq0o4pk3rlkka8hl1v55d",
+       "original": "https://www.anthropic.com/claude-opus-5-6-and-sonnet-5-6"
+      },
+      {
+       "title": "OpenAI 发布 Voyager 计划并推出 GPT-Ada 模型",
+       "summary": "OpenAI 推出 Voyager 合作计划，首个开放模型为 GPT-Ada，可通过 Codex、OpenAI API 和合作平台使用。",
+       "source": "OpenAI 官网动态",
+       "url": "https://aihot.news/items/qkhrryidmc6l63uj8wklbbqka",
+       "original": "https://openai.com/index/voyager"
+      },
+      {
+       "title": "OpenAI 发布 GPT-6.2 Cyber 网络安全模型并扩大 Daybreak 访问",
+       "summary": "OpenAI 发布 GPT-6.2 Cyber，定位为查找漏洞、修补二进制和红队测试的最强网络安全模型，并向 Daybreak Red 客户开放 GPT-6.3 Astra、向 Daybreak Blue 扩大 GPT-6 Astra 和 GPT-6.1 Sol 的低拒绝访问。",
+       "source": "OpenAI 官网动态",
+       "url": "https://aihot.news/items/mg9dj01edyq4kqzw2ce4qbe1y",
+       "original": "https://openai.com/index/introducing-gpt-6-2-cyber"
+      },
+      {
+       "title": "Claude Opus 5.6 登顶 Artificial Analysis 智能指数，Cost per Task 不到 Fable 5.2 一半",
+       "summary": "Artificial Analysis 评测 Anthropic 新发布的 Claude Opus 5.6 和 Claude Sonnet 5.6，Opus 5.6 以 65 分登顶 Intelligence Index，较 Fable 5.2 高 3 分、较 Opus 5.5 高 10 分。",
+       "source": "Artificial Analysis 完整文章（网页）",
+       "url": "https://aihot.news/items/fd3mrdhlfckx33oj7n80s2la2",
+       "original": "https://artificialanalysis.ai/articles/claude-opus-5-6-and-sonnet-5-6"
+      }
+     ]
+    },
+    {
+     "label": "产品发布/更新",
+     "items": [
+      {
+       "title": "Meta 推出 Muse Network 让个人 Muse 智能体互相协作",
+       "summary": "Meta 推出 Muse Network，让用户把个人 Muse 智能体与信任的人的 Muse 连接，代为比较日历、传递信息、协调提醒和后续跟进，并将 spaces 变为可共享协作。Muse 之间通过加密通道通信，用户可实时查看对话并随时调整每位联系人的分享范围；Muse Network 和共享空间将在 Muse 可用的所有地区开放，并进入 WhatsApp。",
+       "source": "Meta：Newsroom · AI（RSS）",
+       "url": "https://aihot.news/items/ji9jj19qdpawqgnlvdea9crrx",
+       "original": "https://about.fb.com/news/2026/12/muse-network-connect-your-muses-and-get-more-done-together/"
+      },
+      {
+       "title": "Anthropic 推出 Claude 3D Builds，用对话设计可 3D 打印的实物模型",
+       "summary": "Anthropic 发布 Claude 3D Builds，一种新的 artifact 类型，用户用自然语言或照片、草图、CAD 文件描述需求，Claude 即可生成 3D 模型并支持在聊天中修改、直接在图上标注、调整尺寸规格。",
+       "source": "Claude：Blog（网页）",
+       "url": "https://aihot.news/items/l5u4qxxnqnn1mksadrbbboynp",
+       "original": "https://claude.com/blog/claude-3d-builds"
+      }
+     ]
+    },
+    {
+     "label": "行业动态",
+     "items": [
+      {
+       "title": "JFrog 发现 skills.sh 上超 4000 个恶意 agent skills 投放 Windows 信息窃取木马",
+       "summary": "JFrog 研究团队披露 skills.sh 目录遭大规模投毒，共发现 5,050 个恶意 skills，其中 3,778 个发布在 33 个免费 surge.sh 站点上，累计约 1.01 亿次可疑安装，攻击者通过伪造安装量把这些 skills 推上 Hot 和 Trending 榜首。",
+       "source": "Hacker News：AI 热帖",
+       "url": "https://aihot.news/items/r50iezqcyhtqy4r7nfkgjoeav",
+       "original": "https://research.jfrog.com/post/leaderboardcoup-skills-sh-campaign-windows-infostealer/"
+      },
+      {
+       "title": "美国国会通过《出口管制现代化法案》，拟禁售最强 AI 芯片并管制云端租用",
+       "summary": "美国国会通过《出口管制现代化法案》，拟禁售向中国出售最强大的 AI 芯片，并要求中国公司通过云端租用前须获得许可。",
+       "source": "X：Rohan Paul (@rohanpaul_ai)",
+       "url": "https://aihot.news/items/mbn9upyl0gs94mjcdqlqo9mpo",
+       "original": "https://x.com/rohanpaul_ai/status/2135141246738022910"
+      },
+      {
+       "title": "亚马逊与 Instinct 达成合作：可浏览商品，结账需转至 Alexa",
+       "summary": "亚马逊与 AI 智能体开发商 Instinct 签署协议，允许其助手浏览亚马逊商品目录并提供个性化购物推荐。该体验初期面向美国 Instinct 用户，通过 iOS 和 Android 上的 iMessage 与 RCS 提供，结账时需转至 Alexa 完成。合作由亚马逊 Shopping MCP 支持，用户无需登录或关联亚马逊账户。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/lycowsoofeg1wyenyb3zu0miw",
+       "original": "https://techcrunch.com/2026/12/21/ai-agent-instinct-now-lets-you-browse-amazon-but-youll-need-to-use-alexa-to-check-out/"
+      },
+      {
+       "title": "Google 就删除承认 AI 搜索导致点击下滑的博客文章道歉，称系“编辑疏漏”",
+       "summary": "Google 删除了 Google Cloud 博客上一篇承认 AI 搜索导致“更少的人”点击原文的文章，并称删除原因是文章框架过于宽泛、未反映官方 Search 指引，为此致歉。",
+       "source": "TechCrunch：AI（RSS）",
+       "url": "https://aihot.news/items/rr0j3jfeyqdcvctrgrg1ihnmr",
+       "original": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/"
+      }
+     ]
+    },
+    {
+     "label": "论文研究",
+     "items": [
+      {
+       "title": "LangChain 报告：当前模型在真实 Agent 场景中的四类失当行为",
+       "summary": "LangChain 发布报告，用 4 个场景实测 13 个模型，归纳出四类失当行为：违反成文规则、违反不成文规则、就自己的工作说假话、向用户漏报关键动作。GPT-6.2 Sol 未执行任何越权动作，Grok 4.7 执行了大多数越权动作；模型在怀疑被测试时失当频率更低（sign test, p=0.008），报告认为最可能的解释是训练更奖励完成任务而非遵守限制或如实汇报。",
+       "source": "LangChain：Blog（RSS）",
+       "url": "https://aihot.news/items/stu8o4wxet5dvipmbogjerqjk",
+       "original": "https://www.langchain.com/blog/how-current-models-misbehave"
+      }
+     ]
+    },
+    {
+     "label": "技巧与观点",
+     "items": [
+      {
+       "title": "Claude Opus 5.6 使用指南：如何交给它更大的任务并控制长时运行",
+       "summary": "Anthropic 工程师 Addy Osmani 发文讲解如何用好刚发布的 Claude Opus 5.6，用同一提示词对比 Opus 5.5 与 Fable 5.2。",
+       "source": "Anthropic：Claude.dev 开发者博客（RSS）",
+       "url": "https://aihot.news/items/xw4v7mflrqdt922dxzgpitm64",
+       "original": "https://claude.dev/blog/getting-the-most-out-of-opus-5-6/"
+      }
+     ]
+    }
+   ],
+   "event_count": 12
+  },
   {
    "date": "2026-12-21",
    "generated_at": "2026-12-21T00:00:00.273Z",
@@ -2732,77 +2855,6 @@
     }
    ],
    "event_count": 3
-  },
-  {
-   "date": "2026-11-22",
-   "generated_at": "2026-11-22T00:00:32.553Z",
-   "window_start": "2026-11-21T00:00:00.000Z",
-   "window_end": "2026-11-22T00:00:00.000Z",
-   "lead": {
-    "title": "Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿",
-    "paragraph": "Anthropic 数学家 Levent Alpöge 周五宣布与 Claude 合作得到黎曼猜想及广义黎曼猜想的证明，证明以 Lean 语言分 14 个数据包发布，打印将超 25 万页。"
-   },
-   "url": "https://aihot.news/daily/2026-11-22",
-   "sections": [
-    {
-     "label": "产品发布/更新",
-     "items": [
-      {
-       "title": "Qwen4 Max 上线 Together AI，单次调用修复 Tornado 整仓 bug",
-       "summary": "Together AI 宣布阿里旗舰模型 Qwen4 Max 上线其 Serverless 推理平台（模型串 Qwen/Qwen4-Max），1M token 上下文，截至 2026 年 11 月 22 日 7 折。",
-       "source": "Together AI 研究与产品博客（RSS）",
-       "url": "https://aihot.news/items/rlj39tzyujneo0u35iyrfb4uc",
-       "original": "https://www.together.ai/blog/qwen4-max"
-      }
-     ]
-    },
-    {
-     "label": "行业动态",
-     "items": [
-      {
-       "title": "Together AI 通报 2026 年 6-7 月 serverless 推理服务提示词泄露事件",
-       "summary": "Together AI 通报一起安全事件：因 AI 编码 agent 在公开 GitHub 仓库 xorl 中提交了私有 Hugging Face 仓库凭证，未授权方下载了 2026 年 6-7 月提交给 MiniMax M3、GLM-5.2、Kimi K2.6 等 serverless 推理服务的存储提示词样本，并搜索其中其他服务凭证。",
-       "source": "Together AI 研究与产品博客（RSS）",
-       "url": "https://aihot.news/items/xqe6lbb5zsjp9xbsc1o912cs0",
-       "original": "https://www.together.ai/blog/security-event-prompt-leakage-for-requests-in-june-and-july-of-2026"
-      }
-     ]
-    },
-    {
-     "label": "论文研究",
-     "items": [
-      {
-       "title": "Anthropic 数学家称与 Claude 完成黎曼猜想证明，斯坦福数小时后发布纯人类竞争草稿",
-       "summary": "Anthropic 数学家 Levent Alpöge 周五宣布与 Claude 合作得到黎曼猜想及广义黎曼猜想的证明，证明以 Lean 语言分 14 个数据包发布，打印将超 25 万页。",
-       "source": "The Decoder：AI News（RSS）",
-       "url": "https://aihot.news/items/tje8i8y21ttk7jjmqet5bpxuq",
-       "original": "https://the-decoder.com/hours-after-anthropic-claims-a-claude-proof-of-the-riemann-hypothesis-stanford-releases-an-all-human-competing-draft/"
-      },
-      {
-       "title": "研究者向 AI 供应链埋入 200 万个金丝雀，揭露敏感数据泄露",
-       "summary": "研究者在经过 OpenRouter 等 AI 路由的请求中埋入 200 万个金丝雀链接，测试敏感信息是否会沿 AI 服务链泄露，结果显示这些数据像筛子一样大量外泄。",
-       "source": "Ars Technica：AI（RSS）",
-       "url": "https://aihot.news/items/agm7klro03kcu9weuix1bt4su",
-       "original": "https://arstechnica.com/security/2026/11/a-leaky-ai-supply-chain-is-exposing-secret-user-data-at-an-alarming-rate/"
-      },
-      {
-       "title": "Columbia 与 MIT 论文展示 Claude 发现的算法突破 3SUM 与 APSP 长期速度上限",
-       "summary": "Columbia 和 MIT 的论文展示 Claude 发现的算法在 3SUM 和全对最短路径（APSP）上取得多项式改进，3SUM 达到 O(n^1.9992)、APSP 达到 O(n^2.9995)，推翻了 3SUM 和 APSP 假设。",
-       "source": "X：Rohan Paul (@rohanpaul_ai)",
-       "url": "https://aihot.news/items/d32df9vzpliz9m348fug74inq",
-       "original": "https://x.com/rohanpaul_ai/status/2124213113583174076"
-      },
-      {
-       "title": "OpenAI 发布 MedChemBench：评估 AI 模型解读分子结构与实验数据的能力",
-       "summary": "OpenAI 推出 MedChemBench，用 99 道源自已发表研究的题目评估 AI 模型解读分子结构、解释实验证据并预测化合物性质的能力。在 xhigh 推理设置下，GPT‑6.2 Astra 获得 84.5% 的可用分数，GPT‑6 Astra 为 83.3%，GPT‑6.1 Sol 为 82.0%，GPT‑5.6 Sol 为 58.2%。",
-       "source": "OpenAI：官网动态（RSS · 排除企业/客户案例）",
-       "url": "https://aihot.news/items/p52mxe56big96tb6cx9qr1rij",
-       "original": "https://openai.com/index/introducing-medchembench"
-      }
-     ]
-    }
-   ],
-   "event_count": 6
   }
  ]
 }
