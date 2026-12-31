@@ -1,10 +1,10 @@
 {
  "meta": {
-  "generated_at": "2026-12-31 20:05:03",
-  "vendors_total": 59,
-  "vendors_with_icon": 36,
-  "models_total": 491,
-  "models_with_icon": 454
+  "generated_at": "2026-12-31 21:05:03",
+  "vendors_total": 58,
+  "vendors_with_icon": 35,
+  "models_total": 488,
+  "models_with_icon": 451
  },
  "icons": {
   "aion-labs": {
@@ -71,11 +71,6 @@
    "f": "a86d2b17e5.png",
    "t": "normal",
    "from": "官网自抓"
-  },
-  "microsoft": {
-   "f": "d171dfef67.png",
-   "t": "normal",
-   "from": "microsoft-365-copilot"
   },
   "minimax": {
    "f": "8e1f15495b.png",
